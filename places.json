@@ -2,7 +2,7 @@
   "source": "Wikidata (CC0)",
   "license": "CC0 1.0",
   "country": "France",
-  "count": 9378,
+  "count": 9382,
   "places": [
     {
       "id": "Q42296758",
@@ -591,8 +591,8 @@
       "id": "Q2858640",
       "name": "appartement du docteur Gagnon",
       "city": "Grenoble",
-      "lat": 45.191624,
-      "lon": 5.7280412,
+      "lat": 45.1917,
+      "lon": 5.7276,
       "wikidata": "http://www.wikidata.org/entity/Q2858640",
       "wikipedia": "https://fr.wikipedia.org/wiki/Appartement_du_docteur_Gagnon",
       "website": "",
@@ -1662,7 +1662,7 @@
       "lon": 2.3382508,
       "wikidata": "http://www.wikidata.org/entity/Q16532548",
       "wikipedia": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_de_l%27Institut_national_d%27histoire_de_l%27art",
-      "website": "http://www.inha.fr/bibliotheque/",
+      "website": "http://bibliotheque.inha.fr/iguana/www.main.cls?surl=bibliotheque-inha",
       "source": "http://www.wikidata.org/entity/Q16532548"
     },
     {
@@ -3547,17 +3547,6 @@
       "source": "http://www.wikidata.org/entity/Q64235098"
     },
     {
-      "id": "Q2941116",
-      "name": "casino municipal de Biarritz",
-      "city": "Biarritz",
-      "lat": 43.483666,
-      "lon": -1.559579,
-      "wikidata": "http://www.wikidata.org/entity/Q2941116",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Casino_municipal_de_Biarritz",
-      "website": "https://congres.biarritz.fr/fr/centres-de-congres/casino-municipal",
-      "source": "http://www.wikidata.org/entity/Q2941116"
-    },
-    {
       "id": "Q63827236",
       "name": "Casino Municipal de Biarritz",
       "city": "Biarritz",
@@ -3567,6 +3556,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q63827236"
+    },
+    {
+      "id": "Q2941116",
+      "name": "casino municipal de Biarritz",
+      "city": "Biarritz",
+      "lat": 43.483666,
+      "lon": -1.559579,
+      "wikidata": "http://www.wikidata.org/entity/Q2941116",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Casino_municipal_de_Biarritz",
+      "website": "https://congres.biarritz.fr/fr/centres-de-congres/casino-municipal",
+      "source": "http://www.wikidata.org/entity/Q2941116"
     },
     {
       "id": "Q28952558",
@@ -5659,6 +5659,17 @@
       "source": "http://www.wikidata.org/entity/Q31062886"
     },
     {
+      "id": "Q42296734",
+      "name": "Cinéma Agora",
+      "city": "18e arrondissement de Paris",
+      "lat": 48.8836287,
+      "lon": 2.3344124,
+      "wikidata": "http://www.wikidata.org/entity/Q42296734",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q42296734"
+    },
+    {
       "id": "Q61858632",
       "name": "cinéma Agora",
       "city": "Châteaulin",
@@ -5679,17 +5690,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q61858636"
-    },
-    {
-      "id": "Q42296734",
-      "name": "Cinéma Agora",
-      "city": "18e arrondissement de Paris",
-      "lat": 48.8836287,
-      "lon": 2.3344124,
-      "wikidata": "http://www.wikidata.org/entity/Q42296734",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q42296734"
     },
     {
       "id": "Q141266941",
@@ -9082,7 +9082,7 @@
     {
       "id": "Q2974750",
       "name": "cité de l'Huître",
-      "city": "Marennes-Hiers-Brouage",
+      "city": "Marennes",
       "lat": 45.8125,
       "lon": -1.1152,
       "wikidata": "http://www.wikidata.org/entity/Q2974750",
@@ -10213,17 +10213,6 @@
       "source": "http://www.wikidata.org/entity/Q95733186"
     },
     {
-      "id": "Q105085133",
-      "name": "Eden-Casino",
-      "city": "Trouville-sur-Mer",
-      "lat": 49.3741,
-      "lon": 0.08555,
-      "wikidata": "http://www.wikidata.org/entity/Q105085133",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q105085133"
-    },
-    {
       "id": "Q102047185",
       "name": "Eden-Casino",
       "city": "Le Crotoy",
@@ -10233,6 +10222,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q102047185"
+    },
+    {
+      "id": "Q105085133",
+      "name": "Eden-Casino",
+      "city": "Trouville-sur-Mer",
+      "lat": 49.3741,
+      "lon": 0.08555,
+      "wikidata": "http://www.wikidata.org/entity/Q105085133",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q105085133"
     },
     {
       "id": "Q115103085",
@@ -11093,17 +11093,6 @@
       "source": "http://www.wikidata.org/entity/Q136795297"
     },
     {
-      "id": "Q3058438",
-      "name": "esplanade Charles-de-Gaulle",
-      "city": "Montpellier",
-      "lat": 43.611375,
-      "lon": 3.881215,
-      "wikidata": "http://www.wikidata.org/entity/Q3058438",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Esplanade_Charles-de-Gaulle_(Montpellier)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3058438"
-    },
-    {
       "id": "Q3058440",
       "name": "esplanade Charles-de-Gaulle",
       "city": "Rennes",
@@ -11113,6 +11102,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Esplanade_Charles-de-Gaulle_(Rennes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3058440"
+    },
+    {
+      "id": "Q3058438",
+      "name": "esplanade Charles-de-Gaulle",
+      "city": "Montpellier",
+      "lat": 43.611375,
+      "lon": 3.881215,
+      "wikidata": "http://www.wikidata.org/entity/Q3058438",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Esplanade_Charles-de-Gaulle_(Montpellier)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3058438"
     },
     {
       "id": "Q93491065",
@@ -12710,17 +12710,6 @@
       "source": "http://www.wikidata.org/entity/Q43056031"
     },
     {
-      "id": "Q46700374",
-      "name": "Grand Théâtre",
-      "city": "Le Havre",
-      "lat": 49.4905,
-      "lon": 0.10594,
-      "wikidata": "http://www.wikidata.org/entity/Q46700374",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_(Le_Havre)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q46700374"
-    },
-    {
       "id": "Q3114602",
       "name": "Grand Théâtre",
       "city": "Angers",
@@ -12730,6 +12719,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_(Angers)",
       "website": "http://www.angers.fr/vivre-a-angers/culture/theatre/grand-theatre/index.html",
       "source": "http://www.wikidata.org/entity/Q3114602"
+    },
+    {
+      "id": "Q46700374",
+      "name": "Grand Théâtre",
+      "city": "Le Havre",
+      "lat": 49.4905,
+      "lon": 0.10594,
+      "wikidata": "http://www.wikidata.org/entity/Q46700374",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_(Le_Havre)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q46700374"
     },
     {
       "id": "Q46104080",
@@ -14393,15 +14393,15 @@
       "source": "http://www.wikidata.org/entity/Q856640"
     },
     {
-      "id": "Q131718834",
+      "id": "Q3207869",
       "name": "La Coupole",
-      "city": "Clermont-Ferrand",
-      "lat": 45.7721,
-      "lon": 3.0813,
-      "wikidata": "http://www.wikidata.org/entity/Q131718834",
-      "wikipedia": "https://fr.wikipedia.org/wiki/La_Coupole_(Clermont-Ferrand)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q131718834"
+      "city": "Saint-Louis",
+      "lat": 47.5857,
+      "lon": 7.56194,
+      "wikidata": "http://www.wikidata.org/entity/Q3207869",
+      "wikipedia": "https://fr.wikipedia.org/wiki/La_Coupole_(Saint-Louis)",
+      "website": "http://www.lacoupole.fr/pre_home/",
+      "source": "http://www.wikidata.org/entity/Q3207869"
     },
     {
       "id": "Q43053719",
@@ -14415,15 +14415,15 @@
       "source": "http://www.wikidata.org/entity/Q43053719"
     },
     {
-      "id": "Q3207869",
+      "id": "Q131718834",
       "name": "La Coupole",
-      "city": "Saint-Louis",
-      "lat": 47.5857,
-      "lon": 7.56194,
-      "wikidata": "http://www.wikidata.org/entity/Q3207869",
-      "wikipedia": "https://fr.wikipedia.org/wiki/La_Coupole_(Saint-Louis)",
-      "website": "http://www.lacoupole.fr/pre_home/",
-      "source": "http://www.wikidata.org/entity/Q3207869"
+      "city": "Clermont-Ferrand",
+      "lat": 45.7721,
+      "lon": 3.0813,
+      "wikidata": "http://www.wikidata.org/entity/Q131718834",
+      "wikipedia": "https://fr.wikipedia.org/wiki/La_Coupole_(Clermont-Ferrand)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q131718834"
     },
     {
       "id": "Q16508468",
@@ -15097,17 +15097,6 @@
       "source": "http://www.wikidata.org/entity/Q112911610"
     },
     {
-      "id": "Q3219625",
-      "name": "Laurette Théâtre",
-      "city": "10ᵉ arrondissement de Paris",
-      "lat": 48.8715,
-      "lon": 2.36817,
-      "wikidata": "http://www.wikidata.org/entity/Q3219625",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Laurette_Th%C3%A9%C3%A2tre",
-      "website": "http://www.laurette-theatre.fr",
-      "source": "http://www.wikidata.org/entity/Q3219625"
-    },
-    {
       "id": "Q3219624",
       "name": "Laurette Théâtre",
       "city": "Avignon",
@@ -15117,6 +15106,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Laurette_Th%C3%A9%C3%A2tre_(Avignon)",
       "website": "http://www.laurette-theatre.fr",
       "source": "http://www.wikidata.org/entity/Q3219624"
+    },
+    {
+      "id": "Q3219625",
+      "name": "Laurette Théâtre",
+      "city": "10ᵉ arrondissement de Paris",
+      "lat": 48.8715,
+      "lon": 2.36817,
+      "wikidata": "http://www.wikidata.org/entity/Q3219625",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Laurette_Th%C3%A9%C3%A2tre",
+      "website": "http://www.laurette-theatre.fr",
+      "source": "http://www.wikidata.org/entity/Q3219625"
     },
     {
       "id": "Q110446134",
@@ -15605,7 +15605,7 @@
     {
       "id": "Q65156549",
       "name": "Le Grand Séchoir",
-      "city": "Vinay",
+      "city": "Isère",
       "lat": 45.21487,
       "lon": 5.41744,
       "wikidata": "http://www.wikidata.org/entity/Q65156549",
@@ -20324,7 +20324,7 @@
     {
       "id": "Q22951765",
       "name": "musée Biochet-Brechot",
-      "city": "Caudebec-en-Caux",
+      "city": "Rives-en-Seine",
       "lat": 49.525316,
       "lon": 0.725889,
       "wikidata": "http://www.wikidata.org/entity/Q22951765",
@@ -21451,7 +21451,7 @@
       "lon": 2.23472,
       "wikidata": "http://www.wikidata.org/entity/Q3329618",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Art_et_d%27Histoire_de_Meudon",
-      "website": "http://www.ville-meudon.fr/culture/musee-dart-et-dhistoire",
+      "website": "https://musee.meudon.fr",
       "source": "http://www.wikidata.org/entity/Q3329618"
     },
     {
@@ -21781,7 +21781,7 @@
       "lon": 7.278453,
       "wikidata": "http://www.wikidata.org/entity/Q936859",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Art_moderne_et_d%27Art_contemporain_de_Nice",
-      "website": "http://www.mamac-nice.org/",
+      "website": "https://mamac-nice.org/english/",
       "source": "http://www.wikidata.org/entity/Q936859"
     },
     {
@@ -21996,7 +21996,7 @@
     {
       "id": "Q17265872",
       "name": "musée d'Histoire de la vie quotidienne",
-      "city": "Petit-Caux",
+      "city": "Saint-Martin-en-Campagne",
       "lat": 49.9571322,
       "lon": 1.226953,
       "wikidata": "http://www.wikidata.org/entity/Q17265872",
@@ -23204,17 +23204,6 @@
       "source": "http://www.wikidata.org/entity/Q23936689"
     },
     {
-      "id": "Q136503849",
-      "name": "musée de l'Illusion",
-      "city": "1er arrondissement de Paris",
-      "lat": 48.863306944,
-      "lon": 2.349979444,
-      "wikidata": "http://www.wikidata.org/entity/Q136503849",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Illusion",
-      "website": "https://museedelillusion.fr",
-      "source": "http://www.wikidata.org/entity/Q136503849"
-    },
-    {
       "id": "Q108293274",
       "name": "musée de l'Illusion",
       "city": "2e arrondissement de Lyon",
@@ -23224,6 +23213,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q108293274"
+    },
+    {
+      "id": "Q136503849",
+      "name": "musée de l'Illusion",
+      "city": "1er arrondissement de Paris",
+      "lat": 48.863306944,
+      "lon": 2.349979444,
+      "wikidata": "http://www.wikidata.org/entity/Q136503849",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Illusion",
+      "website": "https://museedelillusion.fr",
+      "source": "http://www.wikidata.org/entity/Q136503849"
     },
     {
       "id": "Q16008624",
@@ -24249,17 +24249,6 @@
       "source": "http://www.wikidata.org/entity/Q199335"
     },
     {
-      "id": "Q34645170",
-      "name": "Musée de La Faïence",
-      "city": "Moustiers-Sainte-Marie",
-      "lat": 43.846892,
-      "lon": 6.220175,
-      "wikidata": "http://www.wikidata.org/entity/Q34645170",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_fa%C3%AFence_de_Moustiers-Sainte-Marie",
-      "website": "http://www.moustiers.eu/?Musee-de-la-faience&lang=fr",
-      "source": "http://www.wikidata.org/entity/Q34645170"
-    },
-    {
       "id": "Q16873487",
       "name": "musée de la faïence",
       "city": "Rarécourt",
@@ -24269,6 +24258,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Fa%C3%AFence_de_Rar%C3%A9court",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q16873487"
+    },
+    {
+      "id": "Q34645170",
+      "name": "Musée de La Faïence",
+      "city": "Moustiers-Sainte-Marie",
+      "lat": 43.846892,
+      "lon": 6.220175,
+      "wikidata": "http://www.wikidata.org/entity/Q34645170",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_fa%C3%AFence_de_Moustiers-Sainte-Marie",
+      "website": "http://www.moustiers.eu/?Musee-de-la-faience&lang=fr",
+      "source": "http://www.wikidata.org/entity/Q34645170"
     },
     {
       "id": "Q23013069",
@@ -24394,7 +24394,7 @@
     {
       "id": "Q29734225",
       "name": "musée de la Gendarmerie et du Cinéma de Saint-Tropez",
-      "city": "Saint-Tropez",
+      "city": "Var",
       "lat": 43.269444444,
       "lon": 6.635555555,
       "wikidata": "http://www.wikidata.org/entity/Q29734225",
@@ -24658,7 +24658,7 @@
     {
       "id": "Q23719005",
       "name": "musée de la marine",
-      "city": "Honfleur",
+      "city": "Calvados",
       "lat": 49.419763888,
       "lon": 0.233597222,
       "wikidata": "http://www.wikidata.org/entity/Q23719005",
@@ -26320,8 +26320,8 @@
       "id": "Q3330214",
       "name": "musée de Pont-Aven",
       "city": "Pont-Aven",
-      "lat": 47.85515,
-      "lon": -3.746542,
+      "lat": 47.855278,
+      "lon": -3.746667,
       "wikidata": "http://www.wikidata.org/entity/Q3330214",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Pont-Aven",
       "website": "http://www.museepontaven.fr/",
@@ -27529,7 +27529,7 @@
     {
       "id": "Q3330217",
       "name": "musée des Beaux-Arts de Pau",
-      "city": "Pau",
+      "city": "Nouvelle-Aquitaine",
       "lat": 43.297694444,
       "lon": -0.3645,
       "wikidata": "http://www.wikidata.org/entity/Q3330217",
@@ -29972,8 +29972,8 @@
       "id": "Q4820646",
       "name": "musée du Parfum",
       "city": "9e arrondissement de Paris",
-      "lat": 48.871496812,
-      "lon": 2.330263321,
+      "lat": 48.871758833,
+      "lon": 2.3292762,
       "wikidata": "http://www.wikidata.org/entity/Q4820646",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Parfum_(Paris)",
       "website": "https://musee-parfum-paris.fragonard.com",
@@ -30189,17 +30189,6 @@
       "source": "http://www.wikidata.org/entity/Q23646108"
     },
     {
-      "id": "Q23727132",
-      "name": "musée du Prieuré",
-      "city": "Harfleur",
-      "lat": 49.50742,
-      "lon": 0.20145,
-      "wikidata": "http://www.wikidata.org/entity/Q23727132",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Prieur%C3%A9_(Harfleur)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q23727132"
-    },
-    {
       "id": "Q23498484",
       "name": "musée du Prieuré",
       "city": "Charolles",
@@ -30209,6 +30198,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q23498484"
+    },
+    {
+      "id": "Q23727132",
+      "name": "musée du Prieuré",
+      "city": "Harfleur",
+      "lat": 49.50742,
+      "lon": 0.20145,
+      "wikidata": "http://www.wikidata.org/entity/Q23727132",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Prieur%C3%A9_(Harfleur)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q23727132"
     },
     {
       "id": "Q23718936",
@@ -30412,8 +30412,8 @@
       "id": "Q23411847",
       "name": "musée du sapeur-pompier",
       "city": "Vieux-Ferrette",
-      "lat": 47.504111,
-      "lon": 7.303703,
+      "lat": 47.503942,
+      "lon": 7.30412,
       "wikidata": "http://www.wikidata.org/entity/Q23411847",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_sapeur-pompier_d%27Alsace",
       "website": "http://www.musee-sapeur-pompier.fr",
@@ -31401,7 +31401,7 @@
     {
       "id": "Q3330537",
       "name": "musée départemental du Bugey-Valromey",
-      "city": "Lochieu",
+      "city": "Arvière-en-Valromey",
       "lat": 45.9306,
       "lon": 5.7283,
       "wikidata": "http://www.wikidata.org/entity/Q3330537",
@@ -32853,7 +32853,7 @@
     {
       "id": "Q88645574",
       "name": "musée Jean Garcin 39-45 : l'appel de la liberté",
-      "city": "Vaucluse",
+      "city": "Fontaine-de-Vaucluse",
       "lat": 43.922033,
       "lon": 5.13032,
       "wikidata": "http://www.wikidata.org/entity/Q88645574",
@@ -33709,6 +33709,17 @@
       "source": "http://www.wikidata.org/entity/Q3329273"
     },
     {
+      "id": "Q3192181",
+      "name": "musée Matisse",
+      "city": "Le Cateau-Cambrésis",
+      "lat": 50.1059,
+      "lon": 3.541,
+      "wikidata": "http://www.wikidata.org/entity/Q3192181",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Matisse_du_Cateau-Cambr%C3%A9sis",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3192181"
+    },
+    {
       "id": "Q1563354",
       "name": "musée Matisse",
       "city": "Nice",
@@ -33718,17 +33729,6 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Matisse_de_Nice",
       "website": "http://musee-matisse-nice.org/",
       "source": "http://www.wikidata.org/entity/Q1563354"
-    },
-    {
-      "id": "Q3192181",
-      "name": "musée Matisse",
-      "city": "Le Cateau-Cambrésis",
-      "lat": 50.106439,
-      "lon": 3.540875,
-      "wikidata": "http://www.wikidata.org/entity/Q3192181",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Matisse_du_Cateau-Cambr%C3%A9sis",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3192181"
     },
     {
       "id": "Q3329274",
@@ -33799,7 +33799,7 @@
     {
       "id": "Q3330257",
       "name": "musée Miniature et Cinéma",
-      "city": "Lyon",
+      "city": "5e arrondissement de Lyon",
       "lat": 45.76187,
       "lon": 4.82734,
       "wikidata": "http://www.wikidata.org/entity/Q3330257",
@@ -35018,17 +35018,6 @@
       "source": "http://www.wikidata.org/entity/Q2392841"
     },
     {
-      "id": "Q1368360",
-      "name": "musée Picasso",
-      "city": "Antibes",
-      "lat": 43.580833,
-      "lon": 7.128333,
-      "wikidata": "http://www.wikidata.org/entity/Q1368360",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Picasso_(Antibes)",
-      "website": "http://www.antibes-juanlespins.com/les-musees/picasso/",
-      "source": "http://www.wikidata.org/entity/Q1368360"
-    },
-    {
       "id": "Q743206",
       "name": "musée Picasso",
       "city": "Paris",
@@ -35040,15 +35029,15 @@
       "source": "http://www.wikidata.org/entity/Q743206"
     },
     {
-      "id": "Q3329313",
-      "name": "musée Pierre-Corneille",
-      "city": "Rouen",
-      "lat": 49.443,
-      "lon": 1.08695,
-      "wikidata": "http://www.wikidata.org/entity/Q3329313",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Pierre-Corneille_(Rouen)",
-      "website": "https://museepierrecorneille.fr",
-      "source": "http://www.wikidata.org/entity/Q3329313"
+      "id": "Q1368360",
+      "name": "musée Picasso",
+      "city": "Antibes",
+      "lat": 43.580833,
+      "lon": 7.128333,
+      "wikidata": "http://www.wikidata.org/entity/Q1368360",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Picasso_(Antibes)",
+      "website": "http://www.antibes-juanlespins.com/les-musees/picasso/",
+      "source": "http://www.wikidata.org/entity/Q1368360"
     },
     {
       "id": "Q3329311",
@@ -35060,6 +35049,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Pierre-Corneille_(Petit-Couronne)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3329311"
+    },
+    {
+      "id": "Q3329313",
+      "name": "musée Pierre-Corneille",
+      "city": "Rouen",
+      "lat": 49.443,
+      "lon": 1.08695,
+      "wikidata": "http://www.wikidata.org/entity/Q3329313",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Pierre-Corneille_(Rouen)",
+      "website": "https://museepierrecorneille.fr",
+      "source": "http://www.wikidata.org/entity/Q3329313"
     },
     {
       "id": "Q3329316",
@@ -35868,8 +35868,8 @@
       "id": "Q2538129",
       "name": "musée Toulouse-Lautrec",
       "city": "Albi",
-      "lat": 43.929166666,
-      "lon": 2.143055555,
+      "lat": 43.929338,
+      "lon": 2.14317,
       "wikidata": "http://www.wikidata.org/entity/Q2538129",
       "wikipedia": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Toulouse-Lautrec",
       "website": "https://musee-toulouse-lautrec.com",
@@ -37746,6 +37746,17 @@
       "source": "http://www.wikidata.org/entity/Q3360909"
     },
     {
+      "id": "Q142860294",
+      "name": "Palais-Rochechouart",
+      "city": "18e arrondissement de Paris",
+      "lat": 48.883361111,
+      "lon": 2.345444444,
+      "wikidata": "http://www.wikidata.org/entity/Q142860294",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q142860294"
+    },
+    {
       "id": "Q42296566",
       "name": "Palermo",
       "city": "11e arrondissement de Paris",
@@ -38096,6 +38107,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q123298678"
+    },
+    {
+      "id": "Q142865934",
+      "name": "passage Anna Waisman",
+      "city": "Plaisance",
+      "lat": 48.836659,
+      "lon": 2.316922,
+      "wikidata": "http://www.wikidata.org/entity/Q142865934",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Passage_Anna-Waisman",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q142865934"
     },
     {
       "id": "Q42296539",
@@ -39352,15 +39374,15 @@
       "source": "http://www.wikidata.org/entity/Q113026510"
     },
     {
-      "id": "Q3389692",
-      "name": "place Alfred-Dreyfus",
-      "city": "Grenelle",
-      "lat": 48.847,
-      "lon": 2.29275,
-      "wikidata": "http://www.wikidata.org/entity/Q3389692",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Alfred-Dreyfus",
+      "id": "Q3389980",
+      "name": "place Alfred-et-Lucie-Dreyfus",
+      "city": "Place-Vendôme",
+      "lat": 48.8674,
+      "lon": 2.32588,
+      "wikidata": "http://www.wikidata.org/entity/Q3389980",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Alfred-et-Lucie-Dreyfus",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q3389692"
+      "source": "http://www.wikidata.org/entity/Q3389980"
     },
     {
       "id": "Q3389689",
@@ -40036,7 +40058,7 @@
     {
       "id": "Q112073741",
       "name": "place André-Zirnheld",
-      "city": "Batignolles",
+      "city": "17e arrondissement de Paris",
       "lat": 48.88623,
       "lon": 2.31391,
       "wikidata": "http://www.wikidata.org/entity/Q112073741",
@@ -40069,7 +40091,7 @@
     {
       "id": "Q123581432",
       "name": "place Angélique du Coudray",
-      "city": "10ᵉ arrondissement de Paris",
+      "city": "Hôpital-Saint-Louis",
       "lat": 48.87658,
       "lon": 2.36774,
       "wikidata": "http://www.wikidata.org/entity/Q123581432",
@@ -40518,17 +40540,6 @@
       "source": "http://www.wikidata.org/entity/Q55599070"
     },
     {
-      "id": "Q19407179",
-      "name": "place Aristide-Briand",
-      "city": "Reims",
-      "lat": 49.2574,
-      "lon": 4.03908,
-      "wikidata": "http://www.wikidata.org/entity/Q19407179",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Aristide-Briand_(Reims)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q19407179"
-    },
-    {
       "id": "Q111098391",
       "name": "place Aristide-Briand",
       "city": "Meudon",
@@ -40538,6 +40549,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Aristide-Briand_(Meudon)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q111098391"
+    },
+    {
+      "id": "Q19407179",
+      "name": "place Aristide-Briand",
+      "city": "Reims",
+      "lat": 49.2574,
+      "lon": 4.03908,
+      "wikidata": "http://www.wikidata.org/entity/Q19407179",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Aristide-Briand_(Reims)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q19407179"
     },
     {
       "id": "Q27908967",
@@ -40584,28 +40606,6 @@
       "source": "http://www.wikidata.org/entity/Q112070648"
     },
     {
-      "id": "Q113447631",
-      "name": "place Aristide-Briand",
-      "city": "Coubron",
-      "lat": 48.91524225,
-      "lon": 2.57600005,
-      "wikidata": "http://www.wikidata.org/entity/Q113447631",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447631"
-    },
-    {
-      "id": "Q114963278",
-      "name": "place Aristide-Briand",
-      "city": "Cambrai",
-      "lat": 50.17559,
-      "lon": 3.23454,
-      "wikidata": "http://www.wikidata.org/entity/Q114963278",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114963278"
-    },
-    {
       "id": "Q116233053",
       "name": "place Aristide-Briand",
       "city": "Asnières-sur-Seine",
@@ -40615,6 +40615,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116233053"
+    },
+    {
+      "id": "Q113447631",
+      "name": "place Aristide-Briand",
+      "city": "Coubron",
+      "lat": 48.91524225,
+      "lon": 2.57600005,
+      "wikidata": "http://www.wikidata.org/entity/Q113447631",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447631"
     },
     {
       "id": "Q116438158",
@@ -40637,6 +40648,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q118470799"
+    },
+    {
+      "id": "Q114963278",
+      "name": "place Aristide-Briand",
+      "city": "Cambrai",
+      "lat": 50.17559,
+      "lon": 3.23454,
+      "wikidata": "http://www.wikidata.org/entity/Q114963278",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114963278"
     },
     {
       "id": "Q105733741",
@@ -41774,7 +41796,7 @@
     {
       "id": "Q108909197",
       "name": "place Bernard-Tissot",
-      "city": "quartier Gare Jouvenet",
+      "city": "Rouen",
       "lat": 49.4486,
       "lon": 1.09393,
       "wikidata": "http://www.wikidata.org/entity/Q108909197",
@@ -41884,7 +41906,7 @@
     {
       "id": "Q67322105",
       "name": "place Bilal-Berreni",
-      "city": "Charonne",
+      "city": "20e arrondissement de Paris",
       "lat": 48.85739,
       "lon": 2.4079,
       "wikidata": "http://www.wikidata.org/entity/Q67322105",
@@ -41928,7 +41950,7 @@
     {
       "id": "Q2919893",
       "name": "place Blanche",
-      "city": "Saint-Georges",
+      "city": "9e arrondissement de Paris",
       "lat": 48.883888888,
       "lon": 2.3325,
       "wikidata": "http://www.wikidata.org/entity/Q2919893",
@@ -42432,17 +42454,6 @@
       "source": "http://www.wikidata.org/entity/Q3389740"
     },
     {
-      "id": "Q109660546",
-      "name": "place Carnot",
-      "city": "Rouen",
-      "lat": 49.433869,
-      "lon": 1.0914,
-      "wikidata": "http://www.wikidata.org/entity/Q109660546",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Carnot_(Rouen)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q109660546"
-    },
-    {
       "id": "Q78038406",
       "name": "place Carnot",
       "city": "Rosny-sous-Bois",
@@ -42463,6 +42474,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Carnot_(Romainville)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q23013098"
+    },
+    {
+      "id": "Q109660546",
+      "name": "place Carnot",
+      "city": "Rouen",
+      "lat": 49.433869,
+      "lon": 1.0914,
+      "wikidata": "http://www.wikidata.org/entity/Q109660546",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Carnot_(Rouen)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q109660546"
     },
     {
       "id": "Q123964145",
@@ -42993,17 +43015,6 @@
       "source": "http://www.wikidata.org/entity/Q390243"
     },
     {
-      "id": "Q116861118",
-      "name": "place Charles-de-Gaulle",
-      "city": "",
-      "lat": 43.89196843,
-      "lon": -0.50191857,
-      "wikidata": "http://www.wikidata.org/entity/Q116861118",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Charles-de-Gaulle_(Mont-de-Marsan)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q116861118"
-    },
-    {
       "id": "Q52348206",
       "name": "place Charles-de-Gaulle",
       "city": "Saint-Maurice-de-Beynost",
@@ -43169,17 +43180,6 @@
       "source": "http://www.wikidata.org/entity/Q112071359"
     },
     {
-      "id": "Q114842141",
-      "name": "place Charles-de-Gaulle",
-      "city": "Villeneuve-la-Garenne",
-      "lat": 48.938309436,
-      "lon": 2.327409472,
-      "wikidata": "http://www.wikidata.org/entity/Q114842141",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114842141"
-    },
-    {
       "id": "Q116271199",
       "name": "place Charles-de-Gaulle",
       "city": "Saint-Cloud",
@@ -43202,6 +43202,17 @@
       "source": "http://www.wikidata.org/entity/Q116271777"
     },
     {
+      "id": "Q114842141",
+      "name": "place Charles-de-Gaulle",
+      "city": "Villeneuve-la-Garenne",
+      "lat": 48.938309436,
+      "lon": 2.327409472,
+      "wikidata": "http://www.wikidata.org/entity/Q114842141",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114842141"
+    },
+    {
       "id": "Q140377177",
       "name": "place Charles-de-Gaulle",
       "city": "Somain",
@@ -43211,6 +43222,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q140377177"
+    },
+    {
+      "id": "Q116861118",
+      "name": "place Charles-de-Gaulle",
+      "city": "",
+      "lat": 43.89196843,
+      "lon": -0.50191857,
+      "wikidata": "http://www.wikidata.org/entity/Q116861118",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Charles-de-Gaulle_(Mont-de-Marsan)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q116861118"
     },
     {
       "id": "Q132192276",
@@ -44841,17 +44863,6 @@
       "source": "http://www.wikidata.org/entity/Q135611431"
     },
     {
-      "id": "Q1428517",
-      "name": "place d'Armes",
-      "city": "Metz",
-      "lat": 49.11978,
-      "lon": 6.175971,
-      "wikidata": "http://www.wikidata.org/entity/Q1428517",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_d%27Armes_(Metz)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q1428517"
-    },
-    {
       "id": "Q3390197",
       "name": "place d'Armes",
       "city": "Calais",
@@ -44883,6 +44894,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_d%27Armes_(Rodez)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3390201"
+    },
+    {
+      "id": "Q1428517",
+      "name": "place d'Armes",
+      "city": "Metz",
+      "lat": 49.11978,
+      "lon": 6.175971,
+      "wikidata": "http://www.wikidata.org/entity/Q1428517",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_d%27Armes_(Metz)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q1428517"
     },
     {
       "id": "Q96755702",
@@ -46405,7 +46427,7 @@
     {
       "id": "Q73573162",
       "name": "place de Jérusalem",
-      "city": "Ternes",
+      "city": "Plaine-de-Monceaux",
       "lat": 48.88755,
       "lon": 2.29474,
       "wikidata": "http://www.wikidata.org/entity/Q73573162",
@@ -46977,7 +46999,7 @@
     {
       "id": "Q3390296",
       "name": "place de l'Assommoir",
-      "city": "Goutte-d'Or",
+      "city": "18e arrondissement de Paris",
       "lat": 48.8847,
       "lon": 2.35068,
       "wikidata": "http://www.wikidata.org/entity/Q3390296",
@@ -47131,7 +47153,7 @@
     {
       "id": "Q3390301",
       "name": "place de l'Estrapade",
-      "city": "Sorbonne",
+      "city": "Val-de-Grâce",
       "lat": 48.8452,
       "lon": 2.34483,
       "wikidata": "http://www.wikidata.org/entity/Q3390301",
@@ -47283,17 +47305,6 @@
       "source": "http://www.wikidata.org/entity/Q112068282"
     },
     {
-      "id": "Q113413349",
-      "name": "place de l'Europe",
-      "city": "Le Blanc-Mesnil",
-      "lat": 48.94842465,
-      "lon": 2.44527645,
-      "wikidata": "http://www.wikidata.org/entity/Q113413349",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113413349"
-    },
-    {
       "id": "Q116143981",
       "name": "place de l'Europe",
       "city": "Lille",
@@ -47314,6 +47325,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116260511"
+    },
+    {
+      "id": "Q113413349",
+      "name": "place de l'Europe",
+      "city": "Le Blanc-Mesnil",
+      "lat": 48.94842465,
+      "lon": 2.44527645,
+      "wikidata": "http://www.wikidata.org/entity/Q113413349",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113413349"
     },
     {
       "id": "Q125570570",
@@ -47613,6 +47635,39 @@
       "source": "http://www.wikidata.org/entity/Q113026596"
     },
     {
+      "id": "Q114744191",
+      "name": "place de l'Hôtel de Ville",
+      "city": "Fougères",
+      "lat": 48.35196,
+      "lon": -1.20449,
+      "wikidata": "http://www.wikidata.org/entity/Q114744191",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114744191"
+    },
+    {
+      "id": "Q113448662",
+      "name": "place de l'Hôtel de Ville",
+      "city": "Villepinte",
+      "lat": 48.96357,
+      "lon": 2.53452,
+      "wikidata": "http://www.wikidata.org/entity/Q113448662",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113448662"
+    },
+    {
+      "id": "Q116241221",
+      "name": "place de l'Hôtel de Ville",
+      "city": "Antony",
+      "lat": 48.753588532,
+      "lon": 2.296089481,
+      "wikidata": "http://www.wikidata.org/entity/Q116241221",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q116241221"
+    },
+    {
       "id": "Q113447235",
       "name": "place de l'Hôtel de Ville",
       "city": "Aulnay-sous-Bois",
@@ -47646,50 +47701,6 @@
       "source": "http://www.wikidata.org/entity/Q113369535"
     },
     {
-      "id": "Q114744191",
-      "name": "place de l'Hôtel de Ville",
-      "city": "Fougères",
-      "lat": 48.35196,
-      "lon": -1.20449,
-      "wikidata": "http://www.wikidata.org/entity/Q114744191",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114744191"
-    },
-    {
-      "id": "Q113448662",
-      "name": "place de l'Hôtel de Ville",
-      "city": "Villepinte",
-      "lat": 48.96357,
-      "lon": 2.53452,
-      "wikidata": "http://www.wikidata.org/entity/Q113448662",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113448662"
-    },
-    {
-      "id": "Q114842974",
-      "name": "place de l'Hôtel de Ville",
-      "city": "Asnières-sur-Seine",
-      "lat": 48.91061174,
-      "lon": 2.28902543,
-      "wikidata": "http://www.wikidata.org/entity/Q114842974",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114842974"
-    },
-    {
-      "id": "Q116241221",
-      "name": "place de l'Hôtel de Ville",
-      "city": "Antony",
-      "lat": 48.753588532,
-      "lon": 2.296089481,
-      "wikidata": "http://www.wikidata.org/entity/Q116241221",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q116241221"
-    },
-    {
       "id": "Q120735952",
       "name": "place de l'Hôtel de Ville",
       "city": "Châtillon-sur-Chalaronne",
@@ -47710,6 +47721,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q125245628"
+    },
+    {
+      "id": "Q114842974",
+      "name": "place de l'Hôtel de Ville",
+      "city": "Asnières-sur-Seine",
+      "lat": 48.91061174,
+      "lon": 2.28902543,
+      "wikidata": "http://www.wikidata.org/entity/Q114842974",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114842974"
     },
     {
       "id": "Q135404829",
@@ -47833,17 +47855,6 @@
       "source": "http://www.wikidata.org/entity/Q109735307"
     },
     {
-      "id": "Q115767461",
-      "name": "place de l'Hôtel-de-Ville",
-      "city": "Dortan",
-      "lat": 46.31883,
-      "lon": 5.65972,
-      "wikidata": "http://www.wikidata.org/entity/Q115767461",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115767461"
-    },
-    {
       "id": "Q120360752",
       "name": "place de l'Hôtel-de-Ville",
       "city": "Narbonne",
@@ -47864,6 +47875,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q124340513"
+    },
+    {
+      "id": "Q115767461",
+      "name": "place de l'Hôtel-de-Ville",
+      "city": "Dortan",
+      "lat": 46.31883,
+      "lon": 5.65972,
+      "wikidata": "http://www.wikidata.org/entity/Q115767461",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115767461"
     },
     {
       "id": "Q107352828",
@@ -48086,6 +48108,17 @@
       "source": "http://www.wikidata.org/entity/Q135404940"
     },
     {
+      "id": "Q105734216",
+      "name": "place de l'Ormeau",
+      "city": "Toulouse",
+      "lat": 43.57923,
+      "lon": 1.48341,
+      "wikidata": "http://www.wikidata.org/entity/Q105734216",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_l%27Ormeau",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q105734216"
+    },
+    {
       "id": "Q102503698",
       "name": "place de l'Ormeau",
       "city": "Pont-de-Veyle",
@@ -48106,17 +48139,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q141130329"
-    },
-    {
-      "id": "Q105734216",
-      "name": "place de l'Ormeau",
-      "city": "Toulouse",
-      "lat": 43.57923,
-      "lon": 1.48341,
-      "wikidata": "http://www.wikidata.org/entity/Q105734216",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_l%27Ormeau",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q105734216"
     },
     {
       "id": "Q111301526",
@@ -48383,6 +48405,28 @@
       "source": "http://www.wikidata.org/entity/Q97069430"
     },
     {
+      "id": "Q100999268",
+      "name": "place de l'Église",
+      "city": "Le Raincy",
+      "lat": 48.90164,
+      "lon": 2.522,
+      "wikidata": "http://www.wikidata.org/entity/Q100999268",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q100999268"
+    },
+    {
+      "id": "Q101029632",
+      "name": "place de l'Église",
+      "city": "Vitry-sur-Seine",
+      "lat": 48.791650209,
+      "lon": 2.39400619,
+      "wikidata": "http://www.wikidata.org/entity/Q101029632",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q101029632"
+    },
+    {
       "id": "Q100735580",
       "name": "place de l'Église",
       "city": "Ivry-sur-Seine",
@@ -48425,28 +48469,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q100740126"
-    },
-    {
-      "id": "Q100999268",
-      "name": "place de l'Église",
-      "city": "Le Raincy",
-      "lat": 48.90164,
-      "lon": 2.522,
-      "wikidata": "http://www.wikidata.org/entity/Q100999268",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q100999268"
-    },
-    {
-      "id": "Q101029632",
-      "name": "place de l'Église",
-      "city": "Vitry-sur-Seine",
-      "lat": 48.791650209,
-      "lon": 2.39400619,
-      "wikidata": "http://www.wikidata.org/entity/Q101029632",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q101029632"
     },
     {
       "id": "Q103954499",
@@ -48812,6 +48834,17 @@
       "source": "http://www.wikidata.org/entity/Q119252391"
     },
     {
+      "id": "Q122836366",
+      "name": "place de l'Église",
+      "city": "Montrevel-en-Bresse",
+      "lat": 46.33821209,
+      "lon": 5.12675434,
+      "wikidata": "http://www.wikidata.org/entity/Q122836366",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q122836366"
+    },
+    {
       "id": "Q120735986",
       "name": "place de l'Église",
       "city": "Châtillon-sur-Chalaronne",
@@ -48832,17 +48865,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q121600076"
-    },
-    {
-      "id": "Q122836366",
-      "name": "place de l'Église",
-      "city": "Montrevel-en-Bresse",
-      "lat": 46.33821209,
-      "lon": 5.12675434,
-      "wikidata": "http://www.wikidata.org/entity/Q122836366",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q122836366"
     },
     {
       "id": "Q125953517",
@@ -49021,17 +49043,6 @@
       "source": "http://www.wikidata.org/entity/Q135484599"
     },
     {
-      "id": "Q137861259",
-      "name": "place de l'Église",
-      "city": "Saint-Sébastien-sur-Loire",
-      "lat": 47.208568,
-      "lon": -1.503912,
-      "wikidata": "http://www.wikidata.org/entity/Q137861259",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q137861259"
-    },
-    {
       "id": "Q141001683",
       "name": "place de l'Église",
       "city": "Les Sables-d'Olonne",
@@ -49041,6 +49052,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q141001683"
+    },
+    {
+      "id": "Q137861259",
+      "name": "place de l'Église",
+      "city": "Saint-Sébastien-sur-Loire",
+      "lat": 47.208568,
+      "lon": -1.503912,
+      "wikidata": "http://www.wikidata.org/entity/Q137861259",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q137861259"
     },
     {
       "id": "Q110960810",
@@ -49364,7 +49386,7 @@
     {
       "id": "Q3390337",
       "name": "place de l'Île-de-la-Réunion",
-      "city": "Picpus",
+      "city": "12e arrondissement de Paris",
       "lat": 48.848,
       "lon": 2.3992,
       "wikidata": "http://www.wikidata.org/entity/Q3390337",
@@ -49670,28 +49692,6 @@
       "source": "http://www.wikidata.org/entity/Q121564300"
     },
     {
-      "id": "Q3390346",
-      "name": "place de la Bourse",
-      "city": "Bordeaux",
-      "lat": 44.8414,
-      "lon": -0.5701,
-      "wikidata": "http://www.wikidata.org/entity/Q3390346",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Bordeaux)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3390346"
-    },
-    {
-      "id": "Q3390344",
-      "name": "place de la Bourse",
-      "city": "Vivienne",
-      "lat": 48.8692,
-      "lon": 2.34139,
-      "wikidata": "http://www.wikidata.org/entity/Q3390344",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Paris)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3390344"
-    },
-    {
       "id": "Q3390343",
       "name": "place de la Bourse",
       "city": "Nantes",
@@ -49701,6 +49701,28 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Nantes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3390343"
+    },
+    {
+      "id": "Q3390344",
+      "name": "place de la Bourse",
+      "city": "2e arrondissement de Paris",
+      "lat": 48.8692,
+      "lon": 2.34139,
+      "wikidata": "http://www.wikidata.org/entity/Q3390344",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Paris)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3390344"
+    },
+    {
+      "id": "Q3390346",
+      "name": "place de la Bourse",
+      "city": "Bordeaux",
+      "lat": 44.8414,
+      "lon": -0.5701,
+      "wikidata": "http://www.wikidata.org/entity/Q3390346",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Bourse_(Bordeaux)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3390346"
     },
     {
       "id": "Q16855045",
@@ -49857,17 +49879,6 @@
       "source": "http://www.wikidata.org/entity/Q3390348"
     },
     {
-      "id": "Q3390351",
-      "name": "place de la Cathédrale",
-      "city": "Belley",
-      "lat": 45.7578,
-      "lon": 5.6888,
-      "wikidata": "http://www.wikidata.org/entity/Q3390351",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Cath%C3%A9drale_(Belley)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3390351"
-    },
-    {
       "id": "Q3390470",
       "name": "place de la Cathédrale",
       "city": "Strasbourg",
@@ -49879,15 +49890,15 @@
       "source": "http://www.wikidata.org/entity/Q3390470"
     },
     {
-      "id": "Q17154210",
+      "id": "Q3390351",
       "name": "place de la Cathédrale",
-      "city": "Colmar",
-      "lat": 48.0772,
-      "lon": 7.35798,
-      "wikidata": "http://www.wikidata.org/entity/Q17154210",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Cath%C3%A9drale_(Colmar)",
+      "city": "Belley",
+      "lat": 45.7578,
+      "lon": 5.6888,
+      "wikidata": "http://www.wikidata.org/entity/Q3390351",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Cath%C3%A9drale_(Belley)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q17154210"
+      "source": "http://www.wikidata.org/entity/Q3390351"
     },
     {
       "id": "Q21427791",
@@ -49899,6 +49910,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Cath%C3%A9drale_(Rouen)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q21427791"
+    },
+    {
+      "id": "Q17154210",
+      "name": "place de la Cathédrale",
+      "city": "Colmar",
+      "lat": 48.0772,
+      "lon": 7.35798,
+      "wikidata": "http://www.wikidata.org/entity/Q17154210",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Cath%C3%A9drale_(Colmar)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q17154210"
     },
     {
       "id": "Q101070920",
@@ -49945,17 +49967,6 @@
       "source": "http://www.wikidata.org/entity/Q20680885"
     },
     {
-      "id": "Q115799594",
-      "name": "place de la Chapelle",
-      "city": "Nanterre",
-      "lat": 48.890373083,
-      "lon": 2.219886933,
-      "wikidata": "http://www.wikidata.org/entity/Q115799594",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115799594"
-    },
-    {
       "id": "Q120735673",
       "name": "place de la Chapelle",
       "city": "Valeins",
@@ -49965,6 +49976,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q120735673"
+    },
+    {
+      "id": "Q115799594",
+      "name": "place de la Chapelle",
+      "city": "Nanterre",
+      "lat": 48.890373083,
+      "lon": 2.219886933,
+      "wikidata": "http://www.wikidata.org/entity/Q115799594",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115799594"
     },
     {
       "id": "Q110958387",
@@ -50145,7 +50167,7 @@
     {
       "id": "Q3390354",
       "name": "place de la Commune-de-Paris",
-      "city": "Maison-Blanche",
+      "city": "13e arrondissement de Paris",
       "lat": 48.8275,
       "lon": 2.34874,
       "wikidata": "http://www.wikidata.org/entity/Q3390354",
@@ -50165,15 +50187,15 @@
       "source": "http://www.wikidata.org/entity/Q1065164"
     },
     {
-      "id": "Q109018352",
+      "id": "Q61455334",
       "name": "place de la Comédie",
-      "city": "Bordeaux",
-      "lat": 44.84246,
-      "lon": -0.57447,
-      "wikidata": "http://www.wikidata.org/entity/Q109018352",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Com%C3%A9die_(Bordeaux)",
+      "city": "1er arrondissement de Lyon",
+      "lat": 45.767751,
+      "lon": 4.836071,
+      "wikidata": "http://www.wikidata.org/entity/Q61455334",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Com%C3%A9die_(Lyon)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q109018352"
+      "source": "http://www.wikidata.org/entity/Q61455334"
     },
     {
       "id": "Q17355461",
@@ -50187,15 +50209,15 @@
       "source": "http://www.wikidata.org/entity/Q17355461"
     },
     {
-      "id": "Q61455334",
+      "id": "Q109018352",
       "name": "place de la Comédie",
-      "city": "1er arrondissement de Lyon",
-      "lat": 45.767751,
-      "lon": 4.836071,
-      "wikidata": "http://www.wikidata.org/entity/Q61455334",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Com%C3%A9die_(Lyon)",
+      "city": "Bordeaux",
+      "lat": 44.84246,
+      "lon": -0.57447,
+      "wikidata": "http://www.wikidata.org/entity/Q109018352",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Com%C3%A9die_(Bordeaux)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q61455334"
+      "source": "http://www.wikidata.org/entity/Q109018352"
     },
     {
       "id": "Q108781392",
@@ -50211,7 +50233,7 @@
     {
       "id": "Q189503",
       "name": "place de la Concorde",
-      "city": "Madeleine",
+      "city": "Champs-Élysées",
       "lat": 48.8656331,
       "lon": 2.3212357,
       "wikidata": "http://www.wikidata.org/entity/Q189503",
@@ -50374,17 +50396,6 @@
       "source": "http://www.wikidata.org/entity/Q125953519"
     },
     {
-      "id": "Q140666077",
-      "name": "place de la Croix Fleury",
-      "city": "Orléans",
-      "lat": 47.919537499,
-      "lon": 1.918145843,
-      "wikidata": "http://www.wikidata.org/entity/Q140666077",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q140666077"
-    },
-    {
       "id": "Q141390729",
       "name": "place de la Croix Fleury",
       "city": "Fleury-les-Aubrais",
@@ -50394,6 +50405,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q141390729"
+    },
+    {
+      "id": "Q140666077",
+      "name": "place de la Croix Fleury",
+      "city": "Orléans",
+      "lat": 47.919537499,
+      "lon": 1.918145843,
+      "wikidata": "http://www.wikidata.org/entity/Q140666077",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q140666077"
     },
     {
       "id": "Q141534863",
@@ -51056,17 +51078,6 @@
       "source": "http://www.wikidata.org/entity/Q20681590"
     },
     {
-      "id": "Q53865123",
-      "name": "place de la Gare",
-      "city": "Courbevoie",
-      "lat": 48.90605,
-      "lon": 2.2686,
-      "wikidata": "http://www.wikidata.org/entity/Q53865123",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Courbevoie)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q53865123"
-    },
-    {
       "id": "Q85337443",
       "name": "place de la Gare",
       "city": "Le Raincy",
@@ -51078,26 +51089,15 @@
       "source": "http://www.wikidata.org/entity/Q85337443"
     },
     {
-      "id": "Q86679286",
+      "id": "Q20731552",
       "name": "place de la Gare",
-      "city": "Lille",
-      "lat": 50.636666666,
-      "lon": 3.069444444,
-      "wikidata": "http://www.wikidata.org/entity/Q86679286",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Lille)",
+      "city": "Strasbourg",
+      "lat": 48.5847,
+      "lon": 7.73542,
+      "wikidata": "http://www.wikidata.org/entity/Q20731552",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Strasbourg)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q86679286"
-    },
-    {
-      "id": "Q17154197",
-      "name": "place de la Gare",
-      "city": "Colmar",
-      "lat": 48.0721,
-      "lon": 7.34749,
-      "wikidata": "http://www.wikidata.org/entity/Q17154197",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Colmar)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q17154197"
+      "source": "http://www.wikidata.org/entity/Q20731552"
     },
     {
       "id": "Q116270632",
@@ -51122,15 +51122,37 @@
       "source": "http://www.wikidata.org/entity/Q116227232"
     },
     {
-      "id": "Q20731552",
+      "id": "Q53865123",
       "name": "place de la Gare",
-      "city": "Strasbourg",
-      "lat": 48.5847,
-      "lon": 7.73542,
-      "wikidata": "http://www.wikidata.org/entity/Q20731552",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Strasbourg)",
+      "city": "Courbevoie",
+      "lat": 48.90605,
+      "lon": 2.2686,
+      "wikidata": "http://www.wikidata.org/entity/Q53865123",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Courbevoie)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q20731552"
+      "source": "http://www.wikidata.org/entity/Q53865123"
+    },
+    {
+      "id": "Q17154197",
+      "name": "place de la Gare",
+      "city": "Colmar",
+      "lat": 48.0721,
+      "lon": 7.34749,
+      "wikidata": "http://www.wikidata.org/entity/Q17154197",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Colmar)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q17154197"
+    },
+    {
+      "id": "Q86679286",
+      "name": "place de la Gare",
+      "city": "Lille",
+      "lat": 50.636666666,
+      "lon": 3.069444444,
+      "wikidata": "http://www.wikidata.org/entity/Q86679286",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Gare_(Lille)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q86679286"
     },
     {
       "id": "Q62523103",
@@ -51254,17 +51276,6 @@
       "source": "http://www.wikidata.org/entity/Q113448534"
     },
     {
-      "id": "Q115799355",
-      "name": "place de la Gare",
-      "city": "Nanterre",
-      "lat": 48.895239525,
-      "lon": 2.196367,
-      "wikidata": "http://www.wikidata.org/entity/Q115799355",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115799355"
-    },
-    {
       "id": "Q116145076",
       "name": "place de la Gare",
       "city": "Lille",
@@ -51287,17 +51298,6 @@
       "source": "http://www.wikidata.org/entity/Q118469980"
     },
     {
-      "id": "Q120495210",
-      "name": "place de la Gare",
-      "city": "Savigny-sur-Orge",
-      "lat": 48.676318568,
-      "lon": 2.351786857,
-      "wikidata": "http://www.wikidata.org/entity/Q120495210",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q120495210"
-    },
-    {
       "id": "Q123401297",
       "name": "place de la Gare",
       "city": "Vichy",
@@ -51309,6 +51309,17 @@
       "source": "http://www.wikidata.org/entity/Q123401297"
     },
     {
+      "id": "Q120495210",
+      "name": "place de la Gare",
+      "city": "Savigny-sur-Orge",
+      "lat": 48.676318568,
+      "lon": 2.351786857,
+      "wikidata": "http://www.wikidata.org/entity/Q120495210",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q120495210"
+    },
+    {
       "id": "Q125594447",
       "name": "place de la Gare",
       "city": "Laval",
@@ -51318,6 +51329,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q125594447"
+    },
+    {
+      "id": "Q115799355",
+      "name": "place de la Gare",
+      "city": "Nanterre",
+      "lat": 48.895239525,
+      "lon": 2.196367,
+      "wikidata": "http://www.wikidata.org/entity/Q115799355",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115799355"
     },
     {
       "id": "Q127505375",
@@ -51342,17 +51364,6 @@
       "source": "http://www.wikidata.org/entity/Q135609726"
     },
     {
-      "id": "Q139903021",
-      "name": "place de la Gare",
-      "city": "Clamart",
-      "lat": 48.8136046,
-      "lon": 2.272332,
-      "wikidata": "http://www.wikidata.org/entity/Q139903021",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q139903021"
-    },
-    {
       "id": "Q141170126",
       "name": "place de la Gare",
       "city": "Polliat",
@@ -51362,6 +51373,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q141170126"
+    },
+    {
+      "id": "Q139903021",
+      "name": "place de la Gare",
+      "city": "Clamart",
+      "lat": 48.8136046,
+      "lon": 2.272332,
+      "wikidata": "http://www.wikidata.org/entity/Q139903021",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q139903021"
     },
     {
       "id": "Q116143983",
@@ -51529,17 +51551,6 @@
       "source": "http://www.wikidata.org/entity/Q111250418"
     },
     {
-      "id": "Q113368371",
-      "name": "place de la Grande Ceinture",
-      "city": "Drancy",
-      "lat": 48.930016814,
-      "lon": 2.423731542,
-      "wikidata": "http://www.wikidata.org/entity/Q113368371",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113368371"
-    },
-    {
       "id": "Q113528857",
       "name": "place de la Grande Ceinture",
       "city": "Stains",
@@ -51549,6 +51560,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q113528857"
+    },
+    {
+      "id": "Q113368371",
+      "name": "place de la Grande Ceinture",
+      "city": "Drancy",
+      "lat": 48.930016814,
+      "lon": 2.423731542,
+      "wikidata": "http://www.wikidata.org/entity/Q113368371",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113368371"
     },
     {
       "id": "Q134308902",
@@ -51815,17 +51837,6 @@
       "source": "http://www.wikidata.org/entity/Q105950356"
     },
     {
-      "id": "Q3390366",
-      "name": "place de la Liberté",
-      "city": "Brest",
-      "lat": 48.3908,
-      "lon": -4.48556,
-      "wikidata": "http://www.wikidata.org/entity/Q3390366",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Libert%C3%A9_(Brest)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3390366"
-    },
-    {
       "id": "Q3390369",
       "name": "place de la Liberté",
       "city": "Toulon",
@@ -51837,15 +51848,15 @@
       "source": "http://www.wikidata.org/entity/Q3390369"
     },
     {
-      "id": "Q18745292",
+      "id": "Q3390366",
       "name": "place de la Liberté",
-      "city": "Nantes",
-      "lat": 47.2065,
-      "lon": -1.58802,
-      "wikidata": "http://www.wikidata.org/entity/Q18745292",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Libert%C3%A9_(Nantes)",
+      "city": "Brest",
+      "lat": 48.3908,
+      "lon": -4.48556,
+      "wikidata": "http://www.wikidata.org/entity/Q3390366",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Libert%C3%A9_(Brest)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q18745292"
+      "source": "http://www.wikidata.org/entity/Q3390366"
     },
     {
       "id": "Q111147099",
@@ -51857,6 +51868,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Libert%C3%A9_(Poitiers)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q111147099"
+    },
+    {
+      "id": "Q18745292",
+      "name": "place de la Liberté",
+      "city": "Nantes",
+      "lat": 47.2065,
+      "lon": -1.58802,
+      "wikidata": "http://www.wikidata.org/entity/Q18745292",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Libert%C3%A9_(Nantes)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q18745292"
     },
     {
       "id": "Q20796729",
@@ -51914,17 +51936,6 @@
       "source": "http://www.wikidata.org/entity/Q107353016"
     },
     {
-      "id": "Q114860980",
-      "name": "place de la Liberté",
-      "city": "La Garenne-Colombes",
-      "lat": 48.909200862,
-      "lon": 2.246672029,
-      "wikidata": "http://www.wikidata.org/entity/Q114860980",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114860980"
-    },
-    {
       "id": "Q116145077",
       "name": "place de la Liberté",
       "city": "Lille",
@@ -51945,6 +51956,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q118314004"
+    },
+    {
+      "id": "Q114860980",
+      "name": "place de la Liberté",
+      "city": "La Garenne-Colombes",
+      "lat": 48.909200862,
+      "lon": 2.246672029,
+      "wikidata": "http://www.wikidata.org/entity/Q114860980",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114860980"
     },
     {
       "id": "Q135612411",
@@ -52024,17 +52046,6 @@
       "source": "http://www.wikidata.org/entity/Q60848933"
     },
     {
-      "id": "Q96649413",
-      "name": "place de la Libération",
-      "city": "Levallois-Perret",
-      "lat": 48.89327,
-      "lon": 2.27644,
-      "wikidata": "http://www.wikidata.org/entity/Q96649413",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Lib%C3%A9ration_(Levallois-Perret)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q96649413"
-    },
-    {
       "id": "Q113540363",
       "name": "place de la Libération",
       "city": "Bourg-la-Reine",
@@ -52046,6 +52057,17 @@
       "source": "http://www.wikidata.org/entity/Q113540363"
     },
     {
+      "id": "Q96649413",
+      "name": "place de la Libération",
+      "city": "Levallois-Perret",
+      "lat": 48.89327,
+      "lon": 2.27644,
+      "wikidata": "http://www.wikidata.org/entity/Q96649413",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Lib%C3%A9ration_(Levallois-Perret)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q96649413"
+    },
+    {
       "id": "Q73388515",
       "name": "place de la Libération",
       "city": "Fontenay-sous-Bois",
@@ -52055,17 +52077,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q73388515"
-    },
-    {
-      "id": "Q100436931",
-      "name": "place de la Libération",
-      "city": "Saint-Mandé",
-      "lat": 48.838243657,
-      "lon": 2.416577492,
-      "wikidata": "http://www.wikidata.org/entity/Q100436931",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q100436931"
     },
     {
       "id": "Q101070706",
@@ -52088,6 +52099,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q101029323"
+    },
+    {
+      "id": "Q100436931",
+      "name": "place de la Libération",
+      "city": "Saint-Mandé",
+      "lat": 48.838243657,
+      "lon": 2.416577492,
+      "wikidata": "http://www.wikidata.org/entity/Q100436931",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q100436931"
     },
     {
       "id": "Q105396294",
@@ -52167,17 +52189,6 @@
       "source": "http://www.wikidata.org/entity/Q112213848"
     },
     {
-      "id": "Q113413186",
-      "name": "place de la Libération",
-      "city": "Le Blanc-Mesnil",
-      "lat": 48.943773272,
-      "lon": 2.465758257,
-      "wikidata": "http://www.wikidata.org/entity/Q113413186",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113413186"
-    },
-    {
       "id": "Q113455019",
       "name": "place de la Libération",
       "city": "Livry-Gargan",
@@ -52220,6 +52231,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116242418"
+    },
+    {
+      "id": "Q113413186",
+      "name": "place de la Libération",
+      "city": "Le Blanc-Mesnil",
+      "lat": 48.943773272,
+      "lon": 2.465758257,
+      "wikidata": "http://www.wikidata.org/entity/Q113413186",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113413186"
     },
     {
       "id": "Q116307878",
@@ -52862,7 +52884,7 @@
     {
       "id": "Q3390379",
       "name": "place de la Montagne-du-Goulet",
-      "city": "15e arrondissement de Paris",
+      "city": "Javel",
       "lat": 48.8443,
       "lon": 2.27751,
       "wikidata": "http://www.wikidata.org/entity/Q3390379",
@@ -52981,15 +53003,15 @@
       "source": "http://www.wikidata.org/entity/Q113413908"
     },
     {
-      "id": "Q61986942",
+      "id": "Q113239453",
       "name": "place de la Paix",
-      "city": "1er arrondissement de Lyon",
-      "lat": 45.76808,
-      "lon": 4.83172,
-      "wikidata": "http://www.wikidata.org/entity/Q61986942",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Paix_(Lyon)",
+      "city": "Nouméa",
+      "lat": -22.271111111,
+      "lon": 166.440277777,
+      "wikidata": "http://www.wikidata.org/entity/Q113239453",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Paix_(Noum%C3%A9a)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q61986942"
+      "source": "http://www.wikidata.org/entity/Q113239453"
     },
     {
       "id": "Q113840376",
@@ -53003,15 +53025,15 @@
       "source": "http://www.wikidata.org/entity/Q113840376"
     },
     {
-      "id": "Q113239453",
+      "id": "Q61986942",
       "name": "place de la Paix",
-      "city": "Nouméa",
-      "lat": -22.271111111,
-      "lon": 166.440277777,
-      "wikidata": "http://www.wikidata.org/entity/Q113239453",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Paix_(Noum%C3%A9a)",
+      "city": "1er arrondissement de Lyon",
+      "lat": 45.76808,
+      "lon": 4.83172,
+      "wikidata": "http://www.wikidata.org/entity/Q61986942",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_Paix_(Lyon)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q113239453"
+      "source": "http://www.wikidata.org/entity/Q61986942"
     },
     {
       "id": "Q63027063",
@@ -53940,13 +53962,68 @@
     {
       "id": "Q175055",
       "name": "place de la République",
-      "city": "Porte-Saint-Martin",
+      "city": "10ᵉ arrondissement de Paris",
       "lat": 48.867277777,
       "lon": 2.364055555,
       "wikidata": "http://www.wikidata.org/entity/Q175055",
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Paris)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q175055"
+    },
+    {
+      "id": "Q16510105",
+      "name": "place de la République",
+      "city": "Dijon",
+      "lat": 47.3267,
+      "lon": 5.04494,
+      "wikidata": "http://www.wikidata.org/entity/Q16510105",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Dijon)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q16510105"
+    },
+    {
+      "id": "Q110862922",
+      "name": "place de la République",
+      "city": "Vanves",
+      "lat": 48.821037937,
+      "lon": 2.285807881,
+      "wikidata": "http://www.wikidata.org/entity/Q110862922",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Vanves)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q110862922"
+    },
+    {
+      "id": "Q110863239",
+      "name": "place de la République",
+      "city": "Malakoff",
+      "lat": 48.8244253,
+      "lon": 2.30395095,
+      "wikidata": "http://www.wikidata.org/entity/Q110863239",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Malakoff,_Hauts-de-Seine)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q110863239"
+    },
+    {
+      "id": "Q54957491",
+      "name": "place de la République",
+      "city": "Châlons-en-Champagne",
+      "lat": 48.955302,
+      "lon": 4.362521,
+      "wikidata": "http://www.wikidata.org/entity/Q54957491",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Ch%C3%A2lons-en-Champagne)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q54957491"
+    },
+    {
+      "id": "Q27908969",
+      "name": "place de la République",
+      "city": "Fougères",
+      "lat": 48.34988,
+      "lon": -1.19541,
+      "wikidata": "http://www.wikidata.org/entity/Q27908969",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Foug%C3%A8res)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q27908969"
     },
     {
       "id": "Q60853383",
@@ -53971,28 +54048,6 @@
       "source": "http://www.wikidata.org/entity/Q60851506"
     },
     {
-      "id": "Q109706124",
-      "name": "place de la République",
-      "city": "Bois-Colombes",
-      "lat": 48.915,
-      "lon": 2.268611111,
-      "wikidata": "http://www.wikidata.org/entity/Q109706124",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Bois-Colombes)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q109706124"
-    },
-    {
-      "id": "Q85838039",
-      "name": "place de la République",
-      "city": "Bondy",
-      "lat": 48.89518,
-      "lon": 2.47761,
-      "wikidata": "http://www.wikidata.org/entity/Q85838039",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Bondy)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q85838039"
-    },
-    {
       "id": "Q86724386",
       "name": "place de la République",
       "city": "Fontainebleau",
@@ -54002,50 +54057,6 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Fontainebleau)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q86724386"
-    },
-    {
-      "id": "Q16510105",
-      "name": "place de la République",
-      "city": "Dijon",
-      "lat": 47.3267,
-      "lon": 5.04494,
-      "wikidata": "http://www.wikidata.org/entity/Q16510105",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Dijon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q16510105"
-    },
-    {
-      "id": "Q23774348",
-      "name": "place de la République",
-      "city": "Perpignan",
-      "lat": 42.698495,
-      "lon": 2.895293,
-      "wikidata": "http://www.wikidata.org/entity/Q23774348",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Perpignan)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q23774348"
-    },
-    {
-      "id": "Q27908969",
-      "name": "place de la République",
-      "city": "Fougères",
-      "lat": 48.34988,
-      "lon": -1.19541,
-      "wikidata": "http://www.wikidata.org/entity/Q27908969",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Foug%C3%A8res)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q27908969"
-    },
-    {
-      "id": "Q54957491",
-      "name": "place de la République",
-      "city": "Châlons-en-Champagne",
-      "lat": 48.955302,
-      "lon": 4.362521,
-      "wikidata": "http://www.wikidata.org/entity/Q54957491",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Ch%C3%A2lons-en-Champagne)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q54957491"
     },
     {
       "id": "Q106095733",
@@ -54059,26 +54070,37 @@
       "source": "http://www.wikidata.org/entity/Q106095733"
     },
     {
-      "id": "Q110862922",
+      "id": "Q85838039",
       "name": "place de la République",
-      "city": "Vanves",
-      "lat": 48.821037937,
-      "lon": 2.285807881,
-      "wikidata": "http://www.wikidata.org/entity/Q110862922",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Vanves)",
+      "city": "Bondy",
+      "lat": 48.89518,
+      "lon": 2.47761,
+      "wikidata": "http://www.wikidata.org/entity/Q85838039",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Bondy)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q110862922"
+      "source": "http://www.wikidata.org/entity/Q85838039"
     },
     {
-      "id": "Q110863239",
+      "id": "Q23774348",
       "name": "place de la République",
-      "city": "Malakoff",
-      "lat": 48.8244253,
-      "lon": 2.30395095,
-      "wikidata": "http://www.wikidata.org/entity/Q110863239",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Malakoff,_Hauts-de-Seine)",
+      "city": "Perpignan",
+      "lat": 42.698495,
+      "lon": 2.895293,
+      "wikidata": "http://www.wikidata.org/entity/Q23774348",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Perpignan)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q110863239"
+      "source": "http://www.wikidata.org/entity/Q23774348"
+    },
+    {
+      "id": "Q109706124",
+      "name": "place de la République",
+      "city": "Bois-Colombes",
+      "lat": 48.915,
+      "lon": 2.268611111,
+      "wikidata": "http://www.wikidata.org/entity/Q109706124",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Bois-Colombes)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q109706124"
     },
     {
       "id": "Q97069425",
@@ -54312,17 +54334,6 @@
       "source": "http://www.wikidata.org/entity/Q112065861"
     },
     {
-      "id": "Q113447525",
-      "name": "place de la République",
-      "city": "Aulnay-sous-Bois",
-      "lat": 48.92819235,
-      "lon": 2.495364086,
-      "wikidata": "http://www.wikidata.org/entity/Q113447525",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447525"
-    },
-    {
       "id": "Q113455251",
       "name": "place de la République",
       "city": "Clichy-sous-Bois",
@@ -54332,28 +54343,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q113455251"
-    },
-    {
-      "id": "Q114858413",
-      "name": "place de la République",
-      "city": "Colombes",
-      "lat": 48.9224307,
-      "lon": 2.255027575,
-      "wikidata": "http://www.wikidata.org/entity/Q114858413",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114858413"
-    },
-    {
-      "id": "Q114842824",
-      "name": "place de la République",
-      "city": "Asnières-sur-Seine",
-      "lat": 48.925480366,
-      "lon": 2.280663533,
-      "wikidata": "http://www.wikidata.org/entity/Q114842824",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114842824"
     },
     {
       "id": "Q116145078",
@@ -54376,6 +54365,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116145732"
+    },
+    {
+      "id": "Q113447525",
+      "name": "place de la République",
+      "city": "Aulnay-sous-Bois",
+      "lat": 48.92819235,
+      "lon": 2.495364086,
+      "wikidata": "http://www.wikidata.org/entity/Q113447525",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447525"
     },
     {
       "id": "Q116271538",
@@ -54420,6 +54420,28 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q120495323"
+    },
+    {
+      "id": "Q114858413",
+      "name": "place de la République",
+      "city": "Colombes",
+      "lat": 48.9224307,
+      "lon": 2.255027575,
+      "wikidata": "http://www.wikidata.org/entity/Q114858413",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114858413"
+    },
+    {
+      "id": "Q114842824",
+      "name": "place de la République",
+      "city": "Asnières-sur-Seine",
+      "lat": 48.925480366,
+      "lon": 2.280663533,
+      "wikidata": "http://www.wikidata.org/entity/Q114842824",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114842824"
     },
     {
       "id": "Q132729706",
@@ -54653,17 +54675,6 @@
       "source": "http://www.wikidata.org/entity/Q111302656"
     },
     {
-      "id": "Q114860757",
-      "name": "place de la Résistance",
-      "city": "Bois-Colombes",
-      "lat": 48.91500775,
-      "lon": 2.2722959,
-      "wikidata": "http://www.wikidata.org/entity/Q114860757",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114860757"
-    },
-    {
       "id": "Q116255318",
       "name": "place de la Résistance",
       "city": "Issy-les-Moulineaux",
@@ -54695,6 +54706,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q122836372"
+    },
+    {
+      "id": "Q114860757",
+      "name": "place de la Résistance",
+      "city": "Bois-Colombes",
+      "lat": 48.91500775,
+      "lon": 2.2722959,
+      "wikidata": "http://www.wikidata.org/entity/Q114860757",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114860757"
     },
     {
       "id": "Q141066778",
@@ -55170,17 +55192,6 @@
       "source": "http://www.wikidata.org/entity/Q112068287"
     },
     {
-      "id": "Q115251274",
-      "name": "place de la Victoire",
-      "city": "Aulnay-sous-Bois",
-      "lat": 48.94705,
-      "lon": 2.50969,
-      "wikidata": "http://www.wikidata.org/entity/Q115251274",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115251274"
-    },
-    {
       "id": "Q117035161",
       "name": "place de la Victoire",
       "city": "Vichy",
@@ -55190,6 +55201,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q117035161"
+    },
+    {
+      "id": "Q115251274",
+      "name": "place de la Victoire",
+      "city": "Aulnay-sous-Bois",
+      "lat": 48.94705,
+      "lon": 2.50969,
+      "wikidata": "http://www.wikidata.org/entity/Q115251274",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115251274"
     },
     {
       "id": "Q106271171",
@@ -56578,17 +56600,6 @@
       "source": "http://www.wikidata.org/entity/Q109018356"
     },
     {
-      "id": "Q23013100",
-      "name": "place de Verdun",
-      "city": "Saint-Georges-de-Didonne",
-      "lat": 45.60251,
-      "lon": -0.99799,
-      "wikidata": "http://www.wikidata.org/entity/Q23013100",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_Verdun_(Saint-Georges-de-Didonne)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q23013100"
-    },
-    {
       "id": "Q111511785",
       "name": "place de Verdun",
       "city": "Tarbes",
@@ -56598,6 +56609,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_Verdun_(Tarbes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q111511785"
+    },
+    {
+      "id": "Q23013100",
+      "name": "place de Verdun",
+      "city": "Saint-Georges-de-Didonne",
+      "lat": 45.60251,
+      "lon": -0.99799,
+      "wikidata": "http://www.wikidata.org/entity/Q23013100",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_de_Verdun_(Saint-Georges-de-Didonne)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q23013100"
     },
     {
       "id": "Q105099374",
@@ -56655,17 +56677,6 @@
       "source": "http://www.wikidata.org/entity/Q111832828"
     },
     {
-      "id": "Q113447681",
-      "name": "place de Verdun",
-      "city": "Coubron",
-      "lat": 48.915246128,
-      "lon": 2.577590885,
-      "wikidata": "http://www.wikidata.org/entity/Q113447681",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447681"
-    },
-    {
       "id": "Q116143993",
       "name": "place de Verdun",
       "city": "Lille",
@@ -56675,6 +56686,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116143993"
+    },
+    {
+      "id": "Q113447681",
+      "name": "place de Verdun",
+      "city": "Coubron",
+      "lat": 48.915246128,
+      "lon": 2.577590885,
+      "wikidata": "http://www.wikidata.org/entity/Q113447681",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447681"
     },
     {
       "id": "Q118849520",
@@ -56688,17 +56710,6 @@
       "source": "http://www.wikidata.org/entity/Q118849520"
     },
     {
-      "id": "Q120599357",
-      "name": "place de Verdun",
-      "city": "Narbonne",
-      "lat": 43.183532,
-      "lon": 3.006853,
-      "wikidata": "http://www.wikidata.org/entity/Q120599357",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q120599357"
-    },
-    {
       "id": "Q124151397",
       "name": "Place de Verdun",
       "city": "Aix-en-Provence",
@@ -56708,6 +56719,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q124151397"
+    },
+    {
+      "id": "Q120599357",
+      "name": "place de Verdun",
+      "city": "Narbonne",
+      "lat": 43.183532,
+      "lon": 3.006853,
+      "wikidata": "http://www.wikidata.org/entity/Q120599357",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q120599357"
     },
     {
       "id": "Q125570569",
@@ -56789,7 +56811,7 @@
     {
       "id": "Q3390282",
       "name": "place de Wagram",
-      "city": "17e arrondissement de Paris",
+      "city": "Paris",
       "lat": 48.8874,
       "lon": 2.3047,
       "wikidata": "http://www.wikidata.org/entity/Q3390282",
@@ -57106,17 +57128,6 @@
       "source": "http://www.wikidata.org/entity/Q134394966"
     },
     {
-      "id": "Q110958401",
-      "name": "place des Abattoirs",
-      "city": "15e arrondissement de Marseille",
-      "lat": 43.33895806,
-      "lon": 5.35760826,
-      "wikidata": "http://www.wikidata.org/entity/Q110958401",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q110958401"
-    },
-    {
       "id": "Q105734711",
       "name": "place des Abattoirs",
       "city": "Toulouse",
@@ -57126,6 +57137,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Abattoirs",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q105734711"
+    },
+    {
+      "id": "Q110958401",
+      "name": "place des Abattoirs",
+      "city": "15e arrondissement de Marseille",
+      "lat": 43.33895806,
+      "lon": 5.35760826,
+      "wikidata": "http://www.wikidata.org/entity/Q110958401",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q110958401"
     },
     {
       "id": "Q3390487",
@@ -57337,17 +57359,6 @@
       "source": "http://www.wikidata.org/entity/Q135188825"
     },
     {
-      "id": "Q113447141",
-      "name": "place des Anciens Combattants d'Afrique du Nord",
-      "city": "Aulnay-sous-Bois",
-      "lat": 48.943756005,
-      "lon": 2.5005667,
-      "wikidata": "http://www.wikidata.org/entity/Q113447141",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447141"
-    },
-    {
       "id": "Q116241492",
       "name": "place des Anciens Combattants d'Afrique du Nord",
       "city": "Antony",
@@ -57357,6 +57368,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116241492"
+    },
+    {
+      "id": "Q113447141",
+      "name": "place des Anciens Combattants d'Afrique du Nord",
+      "city": "Aulnay-sous-Bois",
+      "lat": 48.943756005,
+      "lon": 2.5005667,
+      "wikidata": "http://www.wikidata.org/entity/Q113447141",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447141"
     },
     {
       "id": "Q105608348",
@@ -57843,17 +57865,6 @@
       "source": "http://www.wikidata.org/entity/Q61455064"
     },
     {
-      "id": "Q109315446",
-      "name": "place des Carmes",
-      "city": "Lyon",
-      "lat": 45.7674,
-      "lon": 4.8316,
-      "wikidata": "http://www.wikidata.org/entity/Q109315446",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Carmes_(Lyon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q109315446"
-    },
-    {
       "id": "Q16510100",
       "name": "place des Carmes",
       "city": "Toulouse",
@@ -57874,6 +57885,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Carmes_(Rouen)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q21619179"
+    },
+    {
+      "id": "Q109315446",
+      "name": "place des Carmes",
+      "city": "Lyon",
+      "lat": 45.7674,
+      "lon": 4.8316,
+      "wikidata": "http://www.wikidata.org/entity/Q109315446",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Carmes_(Lyon)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q109315446"
     },
     {
       "id": "Q24834026",
@@ -58272,17 +58294,6 @@
       "source": "http://www.wikidata.org/entity/Q113141792"
     },
     {
-      "id": "Q19901143",
-      "name": "place des Cordeliers",
-      "city": "2e arrondissement de Lyon",
-      "lat": 45.7635595,
-      "lon": 4.8371459,
-      "wikidata": "http://www.wikidata.org/entity/Q19901143",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Cordeliers_(Lyon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q19901143"
-    },
-    {
       "id": "Q20724453",
       "name": "place des Cordeliers",
       "city": "Dijon",
@@ -58292,6 +58303,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Cordeliers_(Dijon)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q20724453"
+    },
+    {
+      "id": "Q19901143",
+      "name": "place des Cordeliers",
+      "city": "2e arrondissement de Lyon",
+      "lat": 45.7635595,
+      "lon": 4.8371459,
+      "wikidata": "http://www.wikidata.org/entity/Q19901143",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Cordeliers_(Lyon)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q19901143"
     },
     {
       "id": "Q101070976",
@@ -58558,17 +58580,6 @@
       "source": "http://www.wikidata.org/entity/Q113527500"
     },
     {
-      "id": "Q115856809",
-      "name": "place des Droits de l'Enfant",
-      "city": "Bagneux",
-      "lat": 48.79672395,
-      "lon": 2.303471383,
-      "wikidata": "http://www.wikidata.org/entity/Q115856809",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115856809"
-    },
-    {
       "id": "Q122216669",
       "name": "place des Droits de l'Enfant",
       "city": "Issy-les-Moulineaux",
@@ -58578,6 +58589,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q122216669"
+    },
+    {
+      "id": "Q115856809",
+      "name": "place des Droits de l'Enfant",
+      "city": "Bagneux",
+      "lat": 48.79672395,
+      "lon": 2.303471383,
+      "wikidata": "http://www.wikidata.org/entity/Q115856809",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115856809"
     },
     {
       "id": "Q91785394",
@@ -58602,17 +58624,6 @@
       "source": "http://www.wikidata.org/entity/Q100740132"
     },
     {
-      "id": "Q115798960",
-      "name": "place des Droits de l'Homme",
-      "city": "Nanterre",
-      "lat": 48.895844744,
-      "lon": 2.215731244,
-      "wikidata": "http://www.wikidata.org/entity/Q115798960",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115798960"
-    },
-    {
       "id": "Q120735915",
       "name": "place des Droits de l'Homme",
       "city": "Châtillon-sur-Chalaronne",
@@ -58633,6 +58644,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q121600369"
+    },
+    {
+      "id": "Q115798960",
+      "name": "place des Droits de l'Homme",
+      "city": "Nanterre",
+      "lat": 48.895844744,
+      "lon": 2.215731244,
+      "wikidata": "http://www.wikidata.org/entity/Q115798960",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115798960"
     },
     {
       "id": "Q141821874",
@@ -59218,17 +59240,6 @@
       "source": "http://www.wikidata.org/entity/Q72710604"
     },
     {
-      "id": "Q120735891",
-      "name": "place des Halles",
-      "city": "Châtillon-sur-Chalaronne",
-      "lat": 46.118799787,
-      "lon": 4.957150887,
-      "wikidata": "http://www.wikidata.org/entity/Q120735891",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q120735891"
-    },
-    {
       "id": "Q123504553",
       "name": "place des Halles",
       "city": "Chartres",
@@ -59238,6 +59249,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q123504553"
+    },
+    {
+      "id": "Q120735891",
+      "name": "place des Halles",
+      "city": "Châtillon-sur-Chalaronne",
+      "lat": 46.118799787,
+      "lon": 4.957150887,
+      "wikidata": "http://www.wikidata.org/entity/Q120735891",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q120735891"
     },
     {
       "id": "Q125953531",
@@ -59548,17 +59570,6 @@
       "source": "http://www.wikidata.org/entity/Q3390521"
     },
     {
-      "id": "Q96399502",
-      "name": "place des Lices",
-      "city": "",
-      "lat": 43.27,
-      "lon": 6.641138888,
-      "wikidata": "http://www.wikidata.org/entity/Q96399502",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Lices_(Saint-Tropez)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q96399502"
-    },
-    {
       "id": "Q18346412",
       "name": "place des Lices",
       "city": "Rennes",
@@ -59568,6 +59579,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Lices_(Rennes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q18346412"
+    },
+    {
+      "id": "Q96399502",
+      "name": "place des Lices",
+      "city": "",
+      "lat": 43.27,
+      "lon": 6.641138888,
+      "wikidata": "http://www.wikidata.org/entity/Q96399502",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_des_Lices_(Saint-Tropez)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q96399502"
     },
     {
       "id": "Q101070767",
@@ -62265,17 +62287,6 @@
       "source": "http://www.wikidata.org/entity/Q110806441"
     },
     {
-      "id": "Q113369377",
-      "name": "place du 11 Novembre 1918",
-      "city": "Le Bourget",
-      "lat": 48.936760725,
-      "lon": 2.427171225,
-      "wikidata": "http://www.wikidata.org/entity/Q113369377",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113369377"
-    },
-    {
       "id": "Q113502435",
       "name": "place du 11 Novembre 1918",
       "city": "Clichy-sous-Bois",
@@ -62287,15 +62298,15 @@
       "source": "http://www.wikidata.org/entity/Q113502435"
     },
     {
-      "id": "Q114860922",
+      "id": "Q113369377",
       "name": "place du 11 Novembre 1918",
-      "city": "La Garenne-Colombes",
-      "lat": 48.905410996,
-      "lon": 2.237655611,
-      "wikidata": "http://www.wikidata.org/entity/Q114860922",
+      "city": "Le Bourget",
+      "lat": 48.936760725,
+      "lon": 2.427171225,
+      "wikidata": "http://www.wikidata.org/entity/Q113369377",
       "wikipedia": "",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q114860922"
+      "source": "http://www.wikidata.org/entity/Q113369377"
     },
     {
       "id": "Q122261776",
@@ -62307,6 +62318,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q122261776"
+    },
+    {
+      "id": "Q114860922",
+      "name": "place du 11 Novembre 1918",
+      "city": "La Garenne-Colombes",
+      "lat": 48.905410996,
+      "lon": 2.237655611,
+      "wikidata": "http://www.wikidata.org/entity/Q114860922",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114860922"
     },
     {
       "id": "Q116260830",
@@ -62738,6 +62760,28 @@
       "source": "http://www.wikidata.org/entity/Q111818171"
     },
     {
+      "id": "Q114834600",
+      "name": "place du 19 Mars 1962",
+      "city": "Coubron",
+      "lat": 48.91526,
+      "lon": 2.57993,
+      "wikidata": "http://www.wikidata.org/entity/Q114834600",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114834600"
+    },
+    {
+      "id": "Q116255320",
+      "name": "place du 19 Mars 1962",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.818580988,
+      "lon": 2.249170316,
+      "wikidata": "http://www.wikidata.org/entity/Q116255320",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q116255320"
+    },
+    {
       "id": "Q113368106",
       "name": "place du 19 Mars 1962",
       "city": "Drancy",
@@ -62771,37 +62815,15 @@
       "source": "http://www.wikidata.org/entity/Q113414107"
     },
     {
-      "id": "Q114834600",
+      "id": "Q122477665",
       "name": "place du 19 Mars 1962",
-      "city": "Coubron",
-      "lat": 48.91526,
-      "lon": 2.57993,
-      "wikidata": "http://www.wikidata.org/entity/Q114834600",
+      "city": "Suresnes",
+      "lat": 48.8717,
+      "lon": 2.20272,
+      "wikidata": "http://www.wikidata.org/entity/Q122477665",
       "wikipedia": "",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q114834600"
-    },
-    {
-      "id": "Q114858716",
-      "name": "place du 19 Mars 1962",
-      "city": "Colombes",
-      "lat": 48.923999633,
-      "lon": 2.255059,
-      "wikidata": "http://www.wikidata.org/entity/Q114858716",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114858716"
-    },
-    {
-      "id": "Q116255320",
-      "name": "place du 19 Mars 1962",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.818580988,
-      "lon": 2.249170316,
-      "wikidata": "http://www.wikidata.org/entity/Q116255320",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q116255320"
+      "source": "http://www.wikidata.org/entity/Q122477665"
     },
     {
       "id": "Q120495313",
@@ -62813,17 +62835,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q120495313"
-    },
-    {
-      "id": "Q122477665",
-      "name": "place du 19 Mars 1962",
-      "city": "Suresnes",
-      "lat": 48.8717,
-      "lon": 2.20272,
-      "wikidata": "http://www.wikidata.org/entity/Q122477665",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q122477665"
     },
     {
       "id": "Q125419685",
@@ -62857,6 +62868,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q125858018"
+    },
+    {
+      "id": "Q114858716",
+      "name": "place du 19 Mars 1962",
+      "city": "Colombes",
+      "lat": 48.923999633,
+      "lon": 2.255059,
+      "wikidata": "http://www.wikidata.org/entity/Q114858716",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114858716"
     },
     {
       "id": "Q127505404",
@@ -63288,17 +63310,6 @@
       "source": "http://www.wikidata.org/entity/Q113046142"
     },
     {
-      "id": "Q115826478",
-      "name": "place du 8 Mai 1945",
-      "city": "Puteaux",
-      "lat": 48.878726066,
-      "lon": 2.241691666,
-      "wikidata": "http://www.wikidata.org/entity/Q115826478",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115826478"
-    },
-    {
       "id": "Q116227784",
       "name": "place du 8 Mai 1945",
       "city": "Le Plessis-Robinson",
@@ -63354,17 +63365,6 @@
       "source": "http://www.wikidata.org/entity/Q120494225"
     },
     {
-      "id": "Q122216670",
-      "name": "place du 8 Mai 1945",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.821796,
-      "lon": 2.27041372,
-      "wikidata": "http://www.wikidata.org/entity/Q122216670",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q122216670"
-    },
-    {
       "id": "Q123906583",
       "name": "place du 8 Mai 1945",
       "city": "Rezé",
@@ -63376,6 +63376,17 @@
       "source": "http://www.wikidata.org/entity/Q123906583"
     },
     {
+      "id": "Q122216670",
+      "name": "place du 8 Mai 1945",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.821796,
+      "lon": 2.27041372,
+      "wikidata": "http://www.wikidata.org/entity/Q122216670",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q122216670"
+    },
+    {
       "id": "Q125340034",
       "name": "place du 8 Mai 1945",
       "city": "Bois-Colombes",
@@ -63385,6 +63396,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q125340034"
+    },
+    {
+      "id": "Q115826478",
+      "name": "place du 8 Mai 1945",
+      "city": "Puteaux",
+      "lat": 48.878726066,
+      "lon": 2.241691666,
+      "wikidata": "http://www.wikidata.org/entity/Q115826478",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115826478"
     },
     {
       "id": "Q132728696",
@@ -63411,7 +63433,7 @@
     {
       "id": "Q378999",
       "name": "place du 8-Février-1962",
-      "city": "Sainte-Marguerite",
+      "city": "Roquette",
       "lat": 48.854722222,
       "lon": 2.385277777,
       "wikidata": "http://www.wikidata.org/entity/Q378999",
@@ -64038,7 +64060,7 @@
     {
       "id": "Q2723969",
       "name": "place du Carrousel",
-      "city": "Paris",
+      "city": "1er arrondissement de Paris",
       "lat": 48.861443,
       "lon": 2.334117,
       "wikidata": "http://www.wikidata.org/entity/Q2723969",
@@ -64423,7 +64445,7 @@
     {
       "id": "Q1422975",
       "name": "place du Châtelet",
-      "city": "1er arrondissement de Paris",
+      "city": "Saint-Merri",
       "lat": 48.8575,
       "lon": 2.347222222,
       "wikidata": "http://www.wikidata.org/entity/Q1422975",
@@ -64740,17 +64762,6 @@
       "source": "http://www.wikidata.org/entity/Q106643596"
     },
     {
-      "id": "Q113414004",
-      "name": "place du Colonel-Fabien",
-      "city": "Stains",
-      "lat": 48.95654145,
-      "lon": 2.381656,
-      "wikidata": "http://www.wikidata.org/entity/Q113414004",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113414004"
-    },
-    {
       "id": "Q113448159",
       "name": "place du Colonel-Fabien",
       "city": "Tremblay-en-France",
@@ -64760,6 +64771,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q113448159"
+    },
+    {
+      "id": "Q113414004",
+      "name": "place du Colonel-Fabien",
+      "city": "Stains",
+      "lat": 48.95654145,
+      "lon": 2.381656,
+      "wikidata": "http://www.wikidata.org/entity/Q113414004",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113414004"
     },
     {
       "id": "Q110955980",
@@ -66016,15 +66038,15 @@
       "source": "http://www.wikidata.org/entity/Q3390627"
     },
     {
-      "id": "Q88867674",
+      "id": "Q55087343",
       "name": "place du Général-de-Gaulle",
-      "city": "Le Raincy",
-      "lat": 48.89043,
-      "lon": 2.51207,
-      "wikidata": "http://www.wikidata.org/entity/Q88867674",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Le_Raincy)",
+      "city": "Nancy",
+      "lat": 48.69675,
+      "lon": 6.18106,
+      "wikidata": "http://www.wikidata.org/entity/Q55087343",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Nancy)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q88867674"
+      "source": "http://www.wikidata.org/entity/Q55087343"
     },
     {
       "id": "Q64626982",
@@ -66038,6 +66060,17 @@
       "source": "http://www.wikidata.org/entity/Q64626982"
     },
     {
+      "id": "Q106377838",
+      "name": "place du Général-de-Gaulle",
+      "city": "Gagny",
+      "lat": 48.884304702,
+      "lon": 2.53458123,
+      "wikidata": "http://www.wikidata.org/entity/Q106377838",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Gagny)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q106377838"
+    },
+    {
       "id": "Q22248488",
       "name": "place du Général-de-Gaulle",
       "city": "Rouen",
@@ -66047,6 +66080,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Rouen)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q22248488"
+    },
+    {
+      "id": "Q102190663",
+      "name": "place du Général-de-Gaulle",
+      "city": "Fontainebleau",
+      "lat": 48.402495,
+      "lon": 2.696773,
+      "wikidata": "http://www.wikidata.org/entity/Q102190663",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Fontainebleau)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q102190663"
     },
     {
       "id": "Q18611077",
@@ -66060,37 +66104,15 @@
       "source": "http://www.wikidata.org/entity/Q18611077"
     },
     {
-      "id": "Q106377838",
+      "id": "Q88867674",
       "name": "place du Général-de-Gaulle",
-      "city": "Gagny",
-      "lat": 48.884304702,
-      "lon": 2.53458123,
-      "wikidata": "http://www.wikidata.org/entity/Q106377838",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Gagny)",
+      "city": "Le Raincy",
+      "lat": 48.89043,
+      "lon": 2.51207,
+      "wikidata": "http://www.wikidata.org/entity/Q88867674",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Le_Raincy)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q106377838"
-    },
-    {
-      "id": "Q55087343",
-      "name": "place du Général-de-Gaulle",
-      "city": "Nancy",
-      "lat": 48.69675,
-      "lon": 6.18106,
-      "wikidata": "http://www.wikidata.org/entity/Q55087343",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Nancy)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q55087343"
-    },
-    {
-      "id": "Q102190663",
-      "name": "place du Général-de-Gaulle",
-      "city": "Fontainebleau",
-      "lat": 48.402495,
-      "lon": 2.696773,
-      "wikidata": "http://www.wikidata.org/entity/Q102190663",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-de-Gaulle_(Fontainebleau)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q102190663"
+      "source": "http://www.wikidata.org/entity/Q88867674"
     },
     {
       "id": "Q27661914",
@@ -66280,17 +66302,6 @@
       "source": "http://www.wikidata.org/entity/Q112071213"
     },
     {
-      "id": "Q113447117",
-      "name": "place du Général-de-Gaulle",
-      "city": "Aulnay-sous-Bois",
-      "lat": 48.931486257,
-      "lon": 2.494150046,
-      "wikidata": "http://www.wikidata.org/entity/Q113447117",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447117"
-    },
-    {
       "id": "Q116227543",
       "name": "place du Général-de-Gaulle",
       "city": "Fontenay-aux-Roses",
@@ -66311,6 +66322,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116242383"
+    },
+    {
+      "id": "Q113447117",
+      "name": "place du Général-de-Gaulle",
+      "city": "Aulnay-sous-Bois",
+      "lat": 48.931486257,
+      "lon": 2.494150046,
+      "wikidata": "http://www.wikidata.org/entity/Q113447117",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447117"
     },
     {
       "id": "Q116794895",
@@ -66357,17 +66379,6 @@
       "source": "http://www.wikidata.org/entity/Q123504513"
     },
     {
-      "id": "Q86682461",
-      "name": "place du Général-Gouraud",
-      "city": "Neuilly-sur-Seine",
-      "lat": 48.88632,
-      "lon": 2.26154,
-      "wikidata": "http://www.wikidata.org/entity/Q86682461",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Gouraud_(Neuilly-sur-Seine)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q86682461"
-    },
-    {
       "id": "Q15971544",
       "name": "place du Général-Gouraud",
       "city": "Gros-Caillou",
@@ -66377,6 +66388,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Gouraud_(Paris)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q15971544"
+    },
+    {
+      "id": "Q86682461",
+      "name": "place du Général-Gouraud",
+      "city": "Neuilly-sur-Seine",
+      "lat": 48.88632,
+      "lon": 2.26154,
+      "wikidata": "http://www.wikidata.org/entity/Q86682461",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Gouraud_(Neuilly-sur-Seine)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q86682461"
     },
     {
       "id": "Q63232370",
@@ -66434,39 +66456,6 @@
       "source": "http://www.wikidata.org/entity/Q60847282"
     },
     {
-      "id": "Q96621135",
-      "name": "place du Général-Leclerc",
-      "city": "Saint-Mandé",
-      "lat": 48.846581,
-      "lon": 2.4181,
-      "wikidata": "http://www.wikidata.org/entity/Q96621135",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Saint-Mand%C3%A9)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q96621135"
-    },
-    {
-      "id": "Q87413674",
-      "name": "place du Général-Leclerc",
-      "city": "Le Pré-Saint-Gervais",
-      "lat": 48.88297,
-      "lon": 2.40348,
-      "wikidata": "http://www.wikidata.org/entity/Q87413674",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Le_Pr%C3%A9-Saint-Gervais)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q87413674"
-    },
-    {
-      "id": "Q72802423",
-      "name": "place du Général-Leclerc",
-      "city": "Fontenay-sous-Bois",
-      "lat": 48.84728,
-      "lon": 2.47155,
-      "wikidata": "http://www.wikidata.org/entity/Q72802423",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Fontenay-sous-Bois)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q72802423"
-    },
-    {
       "id": "Q65129416",
       "name": "place du Général-Leclerc",
       "city": "Colombes",
@@ -66487,6 +66476,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Suresnes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q86678566"
+    },
+    {
+      "id": "Q72802423",
+      "name": "place du Général-Leclerc",
+      "city": "Fontenay-sous-Bois",
+      "lat": 48.84728,
+      "lon": 2.47155,
+      "wikidata": "http://www.wikidata.org/entity/Q72802423",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Fontenay-sous-Bois)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q72802423"
     },
     {
       "id": "Q116838270",
@@ -66511,6 +66511,28 @@
       "source": "http://www.wikidata.org/entity/Q105398017"
     },
     {
+      "id": "Q96621135",
+      "name": "place du Général-Leclerc",
+      "city": "Saint-Mandé",
+      "lat": 48.846581,
+      "lon": 2.4181,
+      "wikidata": "http://www.wikidata.org/entity/Q96621135",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Saint-Mand%C3%A9)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q96621135"
+    },
+    {
+      "id": "Q87413674",
+      "name": "place du Général-Leclerc",
+      "city": "Le Pré-Saint-Gervais",
+      "lat": 48.88297,
+      "lon": 2.40348,
+      "wikidata": "http://www.wikidata.org/entity/Q87413674",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_G%C3%A9n%C3%A9ral-Leclerc_(Le_Pr%C3%A9-Saint-Gervais)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q87413674"
+    },
+    {
       "id": "Q61467485",
       "name": "place du Général-Leclerc",
       "city": "6e arrondissement de Lyon",
@@ -66522,17 +66544,6 @@
       "source": "http://www.wikidata.org/entity/Q61467485"
     },
     {
-      "id": "Q100436363",
-      "name": "place du Général-Leclerc",
-      "city": "Vincennes",
-      "lat": 48.847227414,
-      "lon": 2.439521421,
-      "wikidata": "http://www.wikidata.org/entity/Q100436363",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q100436363"
-    },
-    {
       "id": "Q100999269",
       "name": "place du Général-Leclerc",
       "city": "Le Raincy",
@@ -66542,6 +66553,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q100999269"
+    },
+    {
+      "id": "Q100436363",
+      "name": "place du Général-Leclerc",
+      "city": "Vincennes",
+      "lat": 48.847227414,
+      "lon": 2.439521421,
+      "wikidata": "http://www.wikidata.org/entity/Q100436363",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q100436363"
     },
     {
       "id": "Q110862882",
@@ -66577,6 +66599,17 @@
       "source": "http://www.wikidata.org/entity/Q111667794"
     },
     {
+      "id": "Q116260447",
+      "name": "place du Général-Leclerc",
+      "city": "Rueil-Malmaison",
+      "lat": 48.881737433,
+      "lon": 2.186237577,
+      "wikidata": "http://www.wikidata.org/entity/Q116260447",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q116260447"
+    },
+    {
       "id": "Q113413586",
       "name": "place du Général-Leclerc",
       "city": "Pierrefitte-sur-Seine",
@@ -66597,28 +66630,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q113447227"
-    },
-    {
-      "id": "Q114860937",
-      "name": "place du Général-Leclerc",
-      "city": "La Garenne-Colombes",
-      "lat": 48.909791866,
-      "lon": 2.2417496,
-      "wikidata": "http://www.wikidata.org/entity/Q114860937",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114860937"
-    },
-    {
-      "id": "Q116260447",
-      "name": "place du Général-Leclerc",
-      "city": "Rueil-Malmaison",
-      "lat": 48.881737433,
-      "lon": 2.186237577,
-      "wikidata": "http://www.wikidata.org/entity/Q116260447",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q116260447"
     },
     {
       "id": "Q116271736",
@@ -66652,6 +66663,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q125792142"
+    },
+    {
+      "id": "Q114860937",
+      "name": "place du Général-Leclerc",
+      "city": "La Garenne-Colombes",
+      "lat": 48.909791866,
+      "lon": 2.2417496,
+      "wikidata": "http://www.wikidata.org/entity/Q114860937",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114860937"
     },
     {
       "id": "Q136838074",
@@ -68029,17 +68051,6 @@
       "source": "http://www.wikidata.org/entity/Q112064426"
     },
     {
-      "id": "Q86675923",
-      "name": "place du Maréchal-Foch",
-      "city": "Nanterre",
-      "lat": 48.88832,
-      "lon": 2.19379,
-      "wikidata": "http://www.wikidata.org/entity/Q86675923",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Mar%C3%A9chal-Foch_(Nanterre)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q86675923"
-    },
-    {
       "id": "Q21427792",
       "name": "place du Maréchal-Foch",
       "city": "Rouen",
@@ -68049,6 +68060,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Mar%C3%A9chal-Foch",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q21427792"
+    },
+    {
+      "id": "Q86675923",
+      "name": "place du Maréchal-Foch",
+      "city": "Nanterre",
+      "lat": 48.88832,
+      "lon": 2.19379,
+      "wikidata": "http://www.wikidata.org/entity/Q86675923",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Mar%C3%A9chal-Foch_(Nanterre)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q86675923"
     },
     {
       "id": "Q22980604",
@@ -68537,7 +68559,7 @@
     {
       "id": "Q3390656",
       "name": "place du Palais-Bourbon",
-      "city": "7e arrondissement de Paris",
+      "city": "Invalides",
       "lat": 48.8606,
       "lon": 2.3183,
       "wikidata": "http://www.wikidata.org/entity/Q3390656",
@@ -69175,7 +69197,7 @@
     {
       "id": "Q112073740",
       "name": "place du Professeur-Christian-Cabrol",
-      "city": "13e arrondissement de Paris",
+      "city": "Gare",
       "lat": 48.8272,
       "lon": 2.36884,
       "wikidata": "http://www.wikidata.org/entity/Q112073740",
@@ -69976,17 +69998,6 @@
       "source": "http://www.wikidata.org/entity/Q111305631"
     },
     {
-      "id": "Q113414002",
-      "name": "place du Souvenir Français",
-      "city": "Stains",
-      "lat": 48.957955075,
-      "lon": 2.384423425,
-      "wikidata": "http://www.wikidata.org/entity/Q113414002",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113414002"
-    },
-    {
       "id": "Q116270803",
       "name": "place du Souvenir Français",
       "city": "Meudon",
@@ -69998,6 +70009,17 @@
       "source": "http://www.wikidata.org/entity/Q116270803"
     },
     {
+      "id": "Q113414002",
+      "name": "place du Souvenir Français",
+      "city": "Stains",
+      "lat": 48.957955075,
+      "lon": 2.384423425,
+      "wikidata": "http://www.wikidata.org/entity/Q113414002",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113414002"
+    },
+    {
       "id": "Q117225965",
       "name": "place du Souvenir Français",
       "city": "Antony",
@@ -70007,28 +70029,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q117225965"
-    },
-    {
-      "id": "Q122148474",
-      "name": "place du Souvenir Français",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.81755,
-      "lon": 2.26187,
-      "wikidata": "http://www.wikidata.org/entity/Q122148474",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q122148474"
-    },
-    {
-      "id": "Q120758349",
-      "name": "place du Souvenir Français",
-      "city": "Mâcon",
-      "lat": 46.32392,
-      "lon": 4.82273,
-      "wikidata": "http://www.wikidata.org/entity/Q120758349",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q120758349"
     },
     {
       "id": "Q122781398",
@@ -70051,6 +70051,28 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q122477666"
+    },
+    {
+      "id": "Q122148474",
+      "name": "place du Souvenir Français",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.81755,
+      "lon": 2.26187,
+      "wikidata": "http://www.wikidata.org/entity/Q122148474",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q122148474"
+    },
+    {
+      "id": "Q120758349",
+      "name": "place du Souvenir Français",
+      "city": "Mâcon",
+      "lat": 46.32392,
+      "lon": 4.82273,
+      "wikidata": "http://www.wikidata.org/entity/Q120758349",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q120758349"
     },
     {
       "id": "Q122216671",
@@ -70273,17 +70295,6 @@
       "source": "http://www.wikidata.org/entity/Q141697957"
     },
     {
-      "id": "Q16510159",
-      "name": "place du Théâtre",
-      "city": "Dijon",
-      "lat": 47.3212,
-      "lon": 5.0434,
-      "wikidata": "http://www.wikidata.org/entity/Q16510159",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Th%C3%A9%C3%A2tre_(Dijon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q16510159"
-    },
-    {
       "id": "Q16510200",
       "name": "place du Théâtre",
       "city": "Lille",
@@ -70293,6 +70304,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Th%C3%A9%C3%A2tre_(Lille)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q16510200"
+    },
+    {
+      "id": "Q16510159",
+      "name": "place du Théâtre",
+      "city": "Dijon",
+      "lat": 47.3212,
+      "lon": 5.0434,
+      "wikidata": "http://www.wikidata.org/entity/Q16510159",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_du_Th%C3%A9%C3%A2tre_(Dijon)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q16510159"
     },
     {
       "id": "Q27908974",
@@ -70317,17 +70339,6 @@
       "source": "http://www.wikidata.org/entity/Q105398154"
     },
     {
-      "id": "Q115826516",
-      "name": "place du Théâtre",
-      "city": "Puteaux",
-      "lat": 48.880478537,
-      "lon": 2.2395429,
-      "wikidata": "http://www.wikidata.org/entity/Q115826516",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115826516"
-    },
-    {
       "id": "Q116271296",
       "name": "place du Théâtre",
       "city": "Sèvres",
@@ -70337,6 +70348,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116271296"
+    },
+    {
+      "id": "Q115826516",
+      "name": "place du Théâtre",
+      "city": "Puteaux",
+      "lat": 48.880478537,
+      "lon": 2.2395429,
+      "wikidata": "http://www.wikidata.org/entity/Q115826516",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115826516"
     },
     {
       "id": "Q122836395",
@@ -70649,7 +70671,7 @@
     {
       "id": "Q3390701",
       "name": "place du Vingt-Deux-Novembre-1943",
-      "city": "Plaine-de-Monceaux",
+      "city": "17e arrondissement de Paris",
       "lat": 48.8855,
       "lon": 2.29351,
       "wikidata": "http://www.wikidata.org/entity/Q3390701",
@@ -72187,6 +72209,17 @@
       "source": "http://www.wikidata.org/entity/Q111667739"
     },
     {
+      "id": "Q113454952",
+      "name": "place François Mitterrand",
+      "city": "Livry-Gargan",
+      "lat": 48.919284225,
+      "lon": 2.537249668,
+      "wikidata": "http://www.wikidata.org/entity/Q113454952",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113454952"
+    },
+    {
       "id": "Q113413881",
       "name": "place François Mitterrand",
       "city": "Épinay-sur-Seine",
@@ -72207,17 +72240,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q113413983"
-    },
-    {
-      "id": "Q113454952",
-      "name": "place François Mitterrand",
-      "city": "Livry-Gargan",
-      "lat": 48.919284225,
-      "lon": 2.537249668,
-      "wikidata": "http://www.wikidata.org/entity/Q113454952",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113454952"
     },
     {
       "id": "Q121564311",
@@ -72770,15 +72792,15 @@
       "source": "http://www.wikidata.org/entity/Q3389819"
     },
     {
-      "id": "Q73260038",
+      "id": "Q30742286",
       "name": "place Gabriel-Péri",
-      "city": "Nanterre",
-      "lat": 48.88996,
-      "lon": 2.19743,
-      "wikidata": "http://www.wikidata.org/entity/Q73260038",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Gabriel-P%C3%A9ri_(Nanterre)",
+      "city": "8e arrondissement de Paris",
+      "lat": 48.875215024,
+      "lon": 2.324578028,
+      "wikidata": "http://www.wikidata.org/entity/Q30742286",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Gabriel-P%C3%A9ri_(Paris)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q73260038"
+      "source": "http://www.wikidata.org/entity/Q30742286"
     },
     {
       "id": "Q108732436",
@@ -72792,15 +72814,15 @@
       "source": "http://www.wikidata.org/entity/Q108732436"
     },
     {
-      "id": "Q30742286",
+      "id": "Q73260038",
       "name": "place Gabriel-Péri",
-      "city": "8e arrondissement de Paris",
-      "lat": 48.875215024,
-      "lon": 2.324578028,
-      "wikidata": "http://www.wikidata.org/entity/Q30742286",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Gabriel-P%C3%A9ri_(Paris)",
+      "city": "Nanterre",
+      "lat": 48.88996,
+      "lon": 2.19743,
+      "wikidata": "http://www.wikidata.org/entity/Q73260038",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Gabriel-P%C3%A9ri_(Nanterre)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q30742286"
+      "source": "http://www.wikidata.org/entity/Q73260038"
     },
     {
       "id": "Q97354169",
@@ -72869,17 +72891,6 @@
       "source": "http://www.wikidata.org/entity/Q113413399"
     },
     {
-      "id": "Q114860783",
-      "name": "place Gabriel-Péri",
-      "city": "Bois-Colombes",
-      "lat": 48.91344984,
-      "lon": 2.272706095,
-      "wikidata": "http://www.wikidata.org/entity/Q114860783",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q114860783"
-    },
-    {
       "id": "Q116271292",
       "name": "place Gabriel-Péri",
       "city": "Sèvres",
@@ -72889,6 +72900,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116271292"
+    },
+    {
+      "id": "Q114860783",
+      "name": "place Gabriel-Péri",
+      "city": "Bois-Colombes",
+      "lat": 48.91344984,
+      "lon": 2.272706095,
+      "wikidata": "http://www.wikidata.org/entity/Q114860783",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q114860783"
     },
     {
       "id": "Q3389820",
@@ -74035,17 +74057,6 @@
       "source": "http://www.wikidata.org/entity/Q58572003"
     },
     {
-      "id": "Q121954013",
-      "name": "place Gisèle Halimi",
-      "city": "Issy-les-Moulineaux",
-      "lat": 48.831698223,
-      "lon": 2.265326794,
-      "wikidata": "http://www.wikidata.org/entity/Q121954013",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q121954013"
-    },
-    {
       "id": "Q123485218",
       "name": "place Gisèle Halimi",
       "city": "Montreuil",
@@ -74055,6 +74066,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q123485218"
+    },
+    {
+      "id": "Q121954013",
+      "name": "place Gisèle Halimi",
+      "city": "Issy-les-Moulineaux",
+      "lat": 48.831698223,
+      "lon": 2.265326794,
+      "wikidata": "http://www.wikidata.org/entity/Q121954013",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q121954013"
     },
     {
       "id": "Q61456773",
@@ -75069,17 +75091,6 @@
       "source": "http://www.wikidata.org/entity/Q107352967"
     },
     {
-      "id": "Q115837496",
-      "name": "place Henri Regnault",
-      "city": "Courbevoie",
-      "lat": 48.8932125,
-      "lon": 2.24255935,
-      "wikidata": "http://www.wikidata.org/entity/Q115837496",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q115837496"
-    },
-    {
       "id": "Q116260371",
       "name": "place Henri Regnault",
       "city": "Rueil-Malmaison",
@@ -75089,6 +75100,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116260371"
+    },
+    {
+      "id": "Q115837496",
+      "name": "place Henri Regnault",
+      "city": "Courbevoie",
+      "lat": 48.8932125,
+      "lon": 2.24255935,
+      "wikidata": "http://www.wikidata.org/entity/Q115837496",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q115837496"
     },
     {
       "id": "Q20681903",
@@ -76369,7 +76391,7 @@
     {
       "id": "Q3390136",
       "name": "place Jan-Karski",
-      "city": "Paris",
+      "city": "Saint-Vincent-de-Paul",
       "lat": 48.8826,
       "lon": 2.3619,
       "wikidata": "http://www.wikidata.org/entity/Q3390136",
@@ -76381,8 +76403,8 @@
       "id": "Q115677434",
       "name": "place Jan-Masaryk",
       "city": "Suresnes",
-      "lat": 48.862252509,
-      "lon": 2.207338747,
+      "lat": 48.86226,
+      "lon": 2.20733,
       "wikidata": "http://www.wikidata.org/entity/Q115677434",
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jan-Masaryk_(Suresnes)",
       "website": "",
@@ -77148,17 +77170,6 @@
       "source": "http://www.wikidata.org/entity/Q114842958"
     },
     {
-      "id": "Q3389882",
-      "name": "place Jean-Jaurès",
-      "city": "7e arrondissement de Lyon",
-      "lat": 45.7396,
-      "lon": 4.83965,
-      "wikidata": "http://www.wikidata.org/entity/Q3389882",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean-Jaur%C3%A8s_(Lyon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3389882"
-    },
-    {
       "id": "Q3389888",
       "name": "place Jean-Jaurès",
       "city": "1er arrondissement de Marseille",
@@ -77181,15 +77192,15 @@
       "source": "http://www.wikidata.org/entity/Q3389884"
     },
     {
-      "id": "Q73523026",
+      "id": "Q3389882",
       "name": "place Jean-Jaurès",
-      "city": "Tours",
-      "lat": 47.39003,
-      "lon": 0.68894,
-      "wikidata": "http://www.wikidata.org/entity/Q73523026",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean-Jaur%C3%A8s_(Tours)",
+      "city": "7e arrondissement de Lyon",
+      "lat": 45.7396,
+      "lon": 4.83965,
+      "wikidata": "http://www.wikidata.org/entity/Q3389882",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean-Jaur%C3%A8s_(Lyon)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q73523026"
+      "source": "http://www.wikidata.org/entity/Q3389882"
     },
     {
       "id": "Q100740143",
@@ -77203,6 +77214,17 @@
       "source": "http://www.wikidata.org/entity/Q100740143"
     },
     {
+      "id": "Q110619769",
+      "name": "place Jean-Jaurès",
+      "city": "Troyes",
+      "lat": 48.294673,
+      "lon": 4.070266,
+      "wikidata": "http://www.wikidata.org/entity/Q110619769",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean_Jaur%C3%A8s_(Troyes)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q110619769"
+    },
+    {
       "id": "Q30742266",
       "name": "place Jean-Jaurès",
       "city": "Saint-Étienne",
@@ -77214,6 +77236,17 @@
       "source": "http://www.wikidata.org/entity/Q30742266"
     },
     {
+      "id": "Q73523026",
+      "name": "place Jean-Jaurès",
+      "city": "Tours",
+      "lat": 47.39003,
+      "lon": 0.68894,
+      "wikidata": "http://www.wikidata.org/entity/Q73523026",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean-Jaur%C3%A8s_(Tours)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q73523026"
+    },
+    {
       "id": "Q116815002",
       "name": "place Jean-Jaurès",
       "city": "Mont-de-Marsan",
@@ -77223,17 +77256,6 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean-Jaur%C3%A8s_(Mont-de-Marsan)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116815002"
-    },
-    {
-      "id": "Q110619769",
-      "name": "place Jean-Jaurès",
-      "city": "Troyes",
-      "lat": 48.294673,
-      "lon": 4.070266,
-      "wikidata": "http://www.wikidata.org/entity/Q110619769",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Jean_Jaur%C3%A8s_(Troyes)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q110619769"
     },
     {
       "id": "Q105491808",
@@ -77368,17 +77390,6 @@
       "source": "http://www.wikidata.org/entity/Q111916702"
     },
     {
-      "id": "Q113413644",
-      "name": "place Jean-Jaurès",
-      "city": "Saint-Denis",
-      "lat": 48.96616213,
-      "lon": 2.360298467,
-      "wikidata": "http://www.wikidata.org/entity/Q113413644",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113413644"
-    },
-    {
       "id": "Q113448175",
       "name": "place Jean-Jaurès",
       "city": "Tremblay-en-France",
@@ -77399,6 +77410,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116260304"
+    },
+    {
+      "id": "Q113413644",
+      "name": "place Jean-Jaurès",
+      "city": "Saint-Denis",
+      "lat": 48.96616213,
+      "lon": 2.360298467,
+      "wikidata": "http://www.wikidata.org/entity/Q113413644",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113413644"
     },
     {
       "id": "Q116271593",
@@ -77610,6 +77632,17 @@
       "source": "http://www.wikidata.org/entity/Q106271046"
     },
     {
+      "id": "Q116227326",
+      "name": "place Jean-Mermoz",
+      "city": "Châtillon",
+      "lat": 48.809519811,
+      "lon": 2.291197455,
+      "wikidata": "http://www.wikidata.org/entity/Q116227326",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q116227326"
+    },
+    {
       "id": "Q113413477",
       "name": "place Jean-Mermoz",
       "city": "Dugny",
@@ -77630,17 +77663,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q114860682"
-    },
-    {
-      "id": "Q116227326",
-      "name": "place Jean-Mermoz",
-      "city": "Châtillon",
-      "lat": 48.809519811,
-      "lon": 2.291197455,
-      "wikidata": "http://www.wikidata.org/entity/Q116227326",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q116227326"
     },
     {
       "id": "Q101070834",
@@ -77775,17 +77797,6 @@
       "source": "http://www.wikidata.org/entity/Q110983592"
     },
     {
-      "id": "Q113413661",
-      "name": "place Jean-Moulin",
-      "city": "Saint-Denis",
-      "lat": 48.95673985,
-      "lon": 2.365636244,
-      "wikidata": "http://www.wikidata.org/entity/Q113413661",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113413661"
-    },
-    {
       "id": "Q113448694",
       "name": "place Jean-Moulin",
       "city": "Villepinte",
@@ -77806,6 +77817,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116241895"
+    },
+    {
+      "id": "Q113413661",
+      "name": "place Jean-Moulin",
+      "city": "Saint-Denis",
+      "lat": 48.95673985,
+      "lon": 2.365636244,
+      "wikidata": "http://www.wikidata.org/entity/Q113413661",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113413661"
     },
     {
       "id": "Q118470168",
@@ -78248,17 +78270,6 @@
       "source": "http://www.wikidata.org/entity/Q112065672"
     },
     {
-      "id": "Q113447070",
-      "name": "place Jeanne-d'Arc",
-      "city": "Aulnay-sous-Bois",
-      "lat": 48.930722411,
-      "lon": 2.49954457,
-      "wikidata": "http://www.wikidata.org/entity/Q113447070",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q113447070"
-    },
-    {
       "id": "Q116144034",
       "name": "place Jeanne-d'Arc",
       "city": "Lille",
@@ -78268,6 +78279,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q116144034"
+    },
+    {
+      "id": "Q113447070",
+      "name": "place Jeanne-d'Arc",
+      "city": "Aulnay-sous-Bois",
+      "lat": 48.930722411,
+      "lon": 2.49954457,
+      "wikidata": "http://www.wikidata.org/entity/Q113447070",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q113447070"
     },
     {
       "id": "Q111305709",
@@ -80604,7 +80626,7 @@
     {
       "id": "Q65155752",
       "name": "place Louise-Catherine-Breslau-et-Madeleine-Zillhardt",
-      "city": "Saint-Germain-des-Prés",
+      "city": "Monnaie",
       "lat": 48.853686111,
       "lon": 2.338397222,
       "wikidata": "http://www.wikidata.org/entity/Q65155752",
@@ -81121,7 +81143,7 @@
     {
       "id": "Q86590414",
       "name": "place Madeleine-Braun",
-      "city": "10ᵉ arrondissement de Paris",
+      "city": "Hôpital-Saint-Louis",
       "lat": 48.875663,
       "lon": 2.359613,
       "wikidata": "http://www.wikidata.org/entity/Q86590414",
@@ -81154,7 +81176,7 @@
     {
       "id": "Q3389956",
       "name": "place Madeleine-Renaud-et-Jean-Louis-Barrault",
-      "city": "Necker",
+      "city": "15e arrondissement de Paris",
       "lat": 48.8386,
       "lon": 2.31455,
       "wikidata": "http://www.wikidata.org/entity/Q3389956",
@@ -81229,17 +81251,6 @@
       "source": "http://www.wikidata.org/entity/Q132188652"
     },
     {
-      "id": "Q100735602",
-      "name": "place Malik-Oussekine",
-      "city": "Ivry-sur-Seine",
-      "lat": 48.802493925,
-      "lon": 2.396769425,
-      "wikidata": "http://www.wikidata.org/entity/Q100735602",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q100735602"
-    },
-    {
       "id": "Q101029287",
       "name": "place Malik-Oussekine",
       "city": "Vitry-sur-Seine",
@@ -81249,6 +81260,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q101029287"
+    },
+    {
+      "id": "Q100735602",
+      "name": "place Malik-Oussekine",
+      "city": "Ivry-sur-Seine",
+      "lat": 48.802493925,
+      "lon": 2.396769425,
+      "wikidata": "http://www.wikidata.org/entity/Q100735602",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q100735602"
     },
     {
       "id": "Q53865144",
@@ -81869,7 +81891,7 @@
     {
       "id": "Q134540652",
       "name": "place Marie Dubas",
-      "city": "Épinettes",
+      "city": "17e arrondissement de Paris",
       "lat": 48.896213,
       "lon": 2.324713,
       "wikidata": "http://www.wikidata.org/entity/Q134540652",
@@ -82100,7 +82122,7 @@
     {
       "id": "Q86735673",
       "name": "place Marthe-Simard",
-      "city": "Plaisance",
+      "city": "14e arrondissement de Paris",
       "lat": 48.826111111,
       "lon": 2.305,
       "wikidata": "http://www.wikidata.org/entity/Q86735673",
@@ -82503,17 +82525,6 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q62026218"
-    },
-    {
-      "id": "Q3389980",
-      "name": "place Maurice-Barrès",
-      "city": "Place-Vendôme",
-      "lat": 48.8674,
-      "lon": 2.32588,
-      "wikidata": "http://www.wikidata.org/entity/Q3389980",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Alfred-et-Lucie-Dreyfus",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3389980"
     },
     {
       "id": "Q3389983",
@@ -84168,7 +84179,7 @@
     {
       "id": "Q85854377",
       "name": "place Ovida-Delect",
-      "city": "4e arrondissement de Paris",
+      "city": "Saint-Gervais",
       "lat": 48.859166666,
       "lon": 2.356111111,
       "wikidata": "http://www.wikidata.org/entity/Q85854377",
@@ -84245,7 +84256,7 @@
     {
       "id": "Q134540647",
       "name": "place Pan Yuliang",
-      "city": "Arts-et-métiers",
+      "city": "3e arrondissement de Paris",
       "lat": 48.865362,
       "lon": 2.356125,
       "wikidata": "http://www.wikidata.org/entity/Q134540647",
@@ -85070,7 +85081,7 @@
     {
       "id": "Q114283548",
       "name": "place Philippe-de-Broca",
-      "city": "Quinze-Vingts",
+      "city": "12e arrondissement de Paris",
       "lat": 48.84689,
       "lon": 2.36674,
       "wikidata": "http://www.wikidata.org/entity/Q114283548",
@@ -85607,17 +85618,6 @@
       "source": "http://www.wikidata.org/entity/Q62442485"
     },
     {
-      "id": "Q105733821",
-      "name": "place Pierre-Mendès-France",
-      "city": "Toulouse",
-      "lat": 43.58774,
-      "lon": 1.46141,
-      "wikidata": "http://www.wikidata.org/entity/Q105733821",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q105733821"
-    },
-    {
       "id": "Q105949995",
       "name": "place Pierre-Mendès-France",
       "city": "Créteil",
@@ -85627,6 +85627,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q105949995"
+    },
+    {
+      "id": "Q105733821",
+      "name": "place Pierre-Mendès-France",
+      "city": "Toulouse",
+      "lat": 43.58774,
+      "lon": 1.46141,
+      "wikidata": "http://www.wikidata.org/entity/Q105733821",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q105733821"
     },
     {
       "id": "Q106438262",
@@ -86465,17 +86476,6 @@
       "source": "http://www.wikidata.org/entity/Q118470503"
     },
     {
-      "id": "Q63027076",
-      "name": "place Raymond-Poincaré",
-      "city": "Versailles",
-      "lat": 48.79707,
-      "lon": 2.13555,
-      "wikidata": "http://www.wikidata.org/entity/Q63027076",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Poincar%C3%A9",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q63027076"
-    },
-    {
       "id": "Q16510163",
       "name": "place Raymond-Poincaré",
       "city": "Nantes",
@@ -86485,6 +86485,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Raymond-Poincar%C3%A9_(Nantes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q16510163"
+    },
+    {
+      "id": "Q63027076",
+      "name": "place Raymond-Poincaré",
+      "city": "Versailles",
+      "lat": 48.79707,
+      "lon": 2.13555,
+      "wikidata": "http://www.wikidata.org/entity/Q63027076",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Poincar%C3%A9",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q63027076"
     },
     {
       "id": "Q123901006",
@@ -86753,7 +86764,7 @@
     {
       "id": "Q56870161",
       "name": "place René-Clair",
-      "city": "Île-de-France",
+      "city": "Épinay-sur-Seine",
       "lat": 48.953659451,
       "lon": 2.311136931,
       "wikidata": "http://www.wikidata.org/entity/Q56870161",
@@ -87884,17 +87895,6 @@
       "source": "http://www.wikidata.org/entity/Q109660435"
     },
     {
-      "id": "Q62070763",
-      "name": "place Saint-André",
-      "city": "Grenoble",
-      "lat": 45.192777777,
-      "lon": 5.728055555,
-      "wikidata": "http://www.wikidata.org/entity/Q62070763",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Andr%C3%A9_(Grenoble)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q62070763"
-    },
-    {
       "id": "Q55599083",
       "name": "place Saint-André",
       "city": "Lille",
@@ -87904,6 +87904,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Andr%C3%A9_(Lille)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q55599083"
+    },
+    {
+      "id": "Q62070763",
+      "name": "place Saint-André",
+      "city": "Grenoble",
+      "lat": 45.192777777,
+      "lon": 5.728055555,
+      "wikidata": "http://www.wikidata.org/entity/Q62070763",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Andr%C3%A9_(Grenoble)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q62070763"
     },
     {
       "id": "Q3390073",
@@ -88403,7 +88414,7 @@
     {
       "id": "Q3390091",
       "name": "place Saint-Gervais",
-      "city": "Saint-Gervais",
+      "city": "4e arrondissement de Paris",
       "lat": 48.8558,
       "lon": 2.35371,
       "wikidata": "http://www.wikidata.org/entity/Q3390091",
@@ -88709,17 +88720,6 @@
       "source": "http://www.wikidata.org/entity/Q3390099"
     },
     {
-      "id": "Q108011425",
-      "name": "place Saint-Louis",
-      "city": "Autun",
-      "lat": 46.94553,
-      "lon": 4.29957,
-      "wikidata": "http://www.wikidata.org/entity/Q108011425",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Louis_(Autun)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q108011425"
-    },
-    {
       "id": "Q34801114",
       "name": "place Saint-Louis",
       "city": "7e arrondissement de Lyon",
@@ -88729,6 +88729,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Louis_(Lyon)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q34801114"
+    },
+    {
+      "id": "Q108011425",
+      "name": "place Saint-Louis",
+      "city": "Autun",
+      "lat": 46.94553,
+      "lon": 4.29957,
+      "wikidata": "http://www.wikidata.org/entity/Q108011425",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Louis_(Autun)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q108011425"
     },
     {
       "id": "Q63027078",
@@ -88896,17 +88907,6 @@
       "source": "http://www.wikidata.org/entity/Q72993205"
     },
     {
-      "id": "Q1201111",
-      "name": "place Saint-Michel",
-      "city": "Sorbonne",
-      "lat": 48.853333,
-      "lon": 2.343889,
-      "wikidata": "http://www.wikidata.org/entity/Q1201111",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Michel_(Paris)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q1201111"
-    },
-    {
       "id": "Q3390103",
       "name": "place Saint-Michel",
       "city": "Le Mans",
@@ -88916,6 +88916,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Michel_(Le_Mans)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3390103"
+    },
+    {
+      "id": "Q1201111",
+      "name": "place Saint-Michel",
+      "city": "Sorbonne",
+      "lat": 48.853333,
+      "lon": 2.343889,
+      "wikidata": "http://www.wikidata.org/entity/Q1201111",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Michel_(Paris)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q1201111"
     },
     {
       "id": "Q15953013",
@@ -89105,17 +89116,6 @@
       "source": "http://www.wikidata.org/entity/Q3390106"
     },
     {
-      "id": "Q2402940",
-      "name": "place Saint-Pierre",
-      "city": "Caen",
-      "lat": 49.1838,
-      "lon": -0.360972,
-      "wikidata": "http://www.wikidata.org/entity/Q2402940",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Pierre_(Caen)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q2402940"
-    },
-    {
       "id": "Q46554110",
       "name": "place Saint-Pierre",
       "city": "Clermont-Ferrand",
@@ -89125,6 +89125,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Pierre_(Clermont-Ferrand)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q46554110"
+    },
+    {
+      "id": "Q2402940",
+      "name": "place Saint-Pierre",
+      "city": "Caen",
+      "lat": 49.1838,
+      "lon": -0.360972,
+      "wikidata": "http://www.wikidata.org/entity/Q2402940",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Pierre_(Caen)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q2402940"
     },
     {
       "id": "Q65096269",
@@ -89327,7 +89338,7 @@
     {
       "id": "Q2735858",
       "name": "place Saint-Sulpice",
-      "city": "Paris",
+      "city": "6e arrondissement de Paris",
       "lat": 48.850833333,
       "lon": 2.333333333,
       "wikidata": "http://www.wikidata.org/entity/Q2735858",
@@ -89424,17 +89435,6 @@
       "source": "http://www.wikidata.org/entity/Q110958525"
     },
     {
-      "id": "Q61986957",
-      "name": "place Saint-Vincent",
-      "city": "1er arrondissement de Lyon",
-      "lat": 45.76818,
-      "lon": 4.82807,
-      "wikidata": "http://www.wikidata.org/entity/Q61986957",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Vincent_(Lyon)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q61986957"
-    },
-    {
       "id": "Q16510230",
       "name": "place Saint-Vincent",
       "city": "Nantes",
@@ -89444,6 +89444,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Vincent_(Nantes)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q16510230"
+    },
+    {
+      "id": "Q61986957",
+      "name": "place Saint-Vincent",
+      "city": "1er arrondissement de Lyon",
+      "lat": 45.76818,
+      "lon": 4.82807,
+      "wikidata": "http://www.wikidata.org/entity/Q61986957",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Saint-Vincent_(Lyon)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q61986957"
     },
     {
       "id": "Q105106667",
@@ -89644,17 +89655,6 @@
       "source": "http://www.wikidata.org/entity/Q118470071"
     },
     {
-      "id": "Q16510262",
-      "name": "place Sainte-Croix",
-      "city": "Nantes",
-      "lat": 47.2154,
-      "lon": -1.55437,
-      "wikidata": "http://www.wikidata.org/entity/Q16510262",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Sainte-Croix_(Nantes)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q16510262"
-    },
-    {
       "id": "Q74360021",
       "name": "place Sainte-Croix",
       "city": "Metz",
@@ -89664,6 +89664,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Place_Sainte-Croix_(Metz)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q74360021"
+    },
+    {
+      "id": "Q16510262",
+      "name": "place Sainte-Croix",
+      "city": "Nantes",
+      "lat": 47.2154,
+      "lon": -1.55437,
+      "wikidata": "http://www.wikidata.org/entity/Q16510262",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Sainte-Croix_(Nantes)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q16510262"
     },
     {
       "id": "Q124740832",
@@ -90097,7 +90108,7 @@
     {
       "id": "Q86239352",
       "name": "place Simon-et-Cyla-Wiesenthal",
-      "city": "Hôpital-Saint-Louis",
+      "city": "10ᵉ arrondissement de Paris",
       "lat": 48.876007,
       "lon": 2.368569,
       "wikidata": "http://www.wikidata.org/entity/Q86239352",
@@ -90438,7 +90449,7 @@
     {
       "id": "Q3390132",
       "name": "place Sully-Lombard",
-      "city": "20e arrondissement de Paris",
+      "city": "Saint-Fargeau",
       "lat": 48.865,
       "lon": 2.40843,
       "wikidata": "http://www.wikidata.org/entity/Q3390132",
@@ -90603,7 +90614,7 @@
     {
       "id": "Q3390138",
       "name": "place Tattegrain",
-      "city": "Muette",
+      "city": "16e arrondissement de Paris",
       "lat": 48.864,
       "lon": 2.27214,
       "wikidata": "http://www.wikidata.org/entity/Q3390138",
@@ -90680,7 +90691,7 @@
     {
       "id": "Q3390147",
       "name": "place Théodore-Rivière",
-      "city": "16e arrondissement de Paris",
+      "city": "Auteuil",
       "lat": 48.847,
       "lon": 2.26841,
       "wikidata": "http://www.wikidata.org/entity/Q3390147",
@@ -90834,7 +90845,7 @@
     {
       "id": "Q3390149",
       "name": "place Tristan-Bernard",
-      "city": "17e arrondissement de Paris",
+      "city": "Ternes",
       "lat": 48.8795546,
       "lon": 2.291476,
       "wikidata": "http://www.wikidata.org/entity/Q3390149",
@@ -91239,17 +91250,6 @@
       "source": "http://www.wikidata.org/entity/Q105566100"
     },
     {
-      "id": "Q105733041",
-      "name": "place Victor Basch",
-      "city": "Toulouse",
-      "lat": 43.59963,
-      "lon": 1.46785,
-      "wikidata": "http://www.wikidata.org/entity/Q105733041",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q105733041"
-    },
-    {
       "id": "Q105816504",
       "name": "place Victor Basch",
       "city": "Maisons-Alfort",
@@ -91259,6 +91259,17 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q105816504"
+    },
+    {
+      "id": "Q105733041",
+      "name": "place Victor Basch",
+      "city": "Toulouse",
+      "lat": 43.59963,
+      "lon": 1.46785,
+      "wikidata": "http://www.wikidata.org/entity/Q105733041",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q105733041"
     },
     {
       "id": "Q125340274",
@@ -91360,6 +91371,17 @@
       "source": "http://www.wikidata.org/entity/Q110958532"
     },
     {
+      "id": "Q3390162",
+      "name": "place Victor-Hugo",
+      "city": "16e arrondissement de Paris",
+      "lat": 48.8697,
+      "lon": 2.28533,
+      "wikidata": "http://www.wikidata.org/entity/Q3390162",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Paris)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3390162"
+    },
+    {
       "id": "Q3390161",
       "name": "place Victor-Hugo",
       "city": "Besançon",
@@ -91371,26 +91393,15 @@
       "source": "http://www.wikidata.org/entity/Q3390161"
     },
     {
-      "id": "Q3390162",
+      "id": "Q100740154",
       "name": "place Victor-Hugo",
-      "city": "Chaillot",
-      "lat": 48.8697,
-      "lon": 2.28533,
-      "wikidata": "http://www.wikidata.org/entity/Q3390162",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Paris)",
+      "city": "Saint-Denis",
+      "lat": 48.935760696,
+      "lon": 2.358338671,
+      "wikidata": "http://www.wikidata.org/entity/Q100740154",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Saint-Denis)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q3390162"
-    },
-    {
-      "id": "Q96089939",
-      "name": "place Victor-Hugo",
-      "city": "Grenoble",
-      "lat": 45.18896,
-      "lon": 5.72463,
-      "wikidata": "http://www.wikidata.org/entity/Q96089939",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Grenoble)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q96089939"
+      "source": "http://www.wikidata.org/entity/Q100740154"
     },
     {
       "id": "Q72866582",
@@ -91404,15 +91415,15 @@
       "source": "http://www.wikidata.org/entity/Q72866582"
     },
     {
-      "id": "Q100740154",
+      "id": "Q96089939",
       "name": "place Victor-Hugo",
-      "city": "Saint-Denis",
-      "lat": 48.935760696,
-      "lon": 2.358338671,
-      "wikidata": "http://www.wikidata.org/entity/Q100740154",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Saint-Denis)",
+      "city": "Grenoble",
+      "lat": 45.18896,
+      "lon": 5.72463,
+      "wikidata": "http://www.wikidata.org/entity/Q96089939",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_(Grenoble)",
       "website": "",
-      "source": "http://www.wikidata.org/entity/Q100740154"
+      "source": "http://www.wikidata.org/entity/Q96089939"
     },
     {
       "id": "Q99291975",
@@ -91945,7 +91956,7 @@
     {
       "id": "Q3390729",
       "name": "place Édith-Piaf",
-      "city": "20e arrondissement de Paris",
+      "city": "Saint-Fargeau",
       "lat": 48.8648,
       "lon": 2.40514,
       "wikidata": "http://www.wikidata.org/entity/Q3390729",
@@ -91978,7 +91989,7 @@
     {
       "id": "Q71400704",
       "name": "place Édith-Thomas",
-      "city": "Petit-Montrouge",
+      "city": "Paris",
       "lat": 48.821515,
       "lon": 2.327683,
       "wikidata": "http://www.wikidata.org/entity/Q71400704",
@@ -92154,7 +92165,7 @@
     {
       "id": "Q3390728",
       "name": "place Édouard-Renard",
-      "city": "Bel-Air",
+      "city": "12e arrondissement de Paris",
       "lat": 48.8351,
       "lon": 2.40733,
       "wikidata": "http://www.wikidata.org/entity/Q3390728",
@@ -92209,7 +92220,7 @@
     {
       "id": "Q3390733",
       "name": "place Élisabeth-Dmitrieff",
-      "city": "Arts-et-métiers",
+      "city": "3e arrondissement de Paris",
       "lat": 48.8665,
       "lon": 2.3615,
       "wikidata": "http://www.wikidata.org/entity/Q3390733",
@@ -92363,7 +92374,7 @@
     {
       "id": "Q3390734",
       "name": "place Émile-Landrin",
-      "city": "Père-Lachaise",
+      "city": "20e arrondissement de Paris",
       "lat": 48.8641,
       "lon": 2.40028,
       "wikidata": "http://www.wikidata.org/entity/Q3390734",
@@ -92561,7 +92572,7 @@
     {
       "id": "Q3390742",
       "name": "place Étienne-Pernet",
-      "city": "15e arrondissement de Paris",
+      "city": "Javel",
       "lat": 48.8436,
       "lon": 2.29314,
       "wikidata": "http://www.wikidata.org/entity/Q3390742",
@@ -93347,7 +93358,7 @@
       "lon": 2.12197,
       "wikidata": "http://www.wikidata.org/entity/Q141053039",
       "wikipedia": "",
-      "website": "http://www.museehistoiredefrance.fr",
+      "website": "https://www.chateauversailles.fr/",
       "source": "http://www.wikidata.org/entity/Q141053039"
     },
     {
@@ -94278,8 +94289,8 @@
       "id": "Q3469925",
       "name": "salle du Conservatoire",
       "city": "9e arrondissement de Paris",
-      "lat": 48.8723,
-      "lon": 2.3468,
+      "lat": 48.872611,
+      "lon": 2.346916667,
       "wikidata": "http://www.wikidata.org/entity/Q3469925",
       "wikipedia": "https://fr.wikipedia.org/wiki/Salle_du_Conservatoire",
       "website": "",
@@ -97476,6 +97487,17 @@
       "source": "http://www.wikidata.org/entity/Q46700081"
     },
     {
+      "id": "Q43038643",
+      "name": "théâtre de la Ville - Les Abbesses",
+      "city": "Paris",
+      "lat": 48.884773,
+      "lon": 2.337213,
+      "wikidata": "http://www.wikidata.org/entity/Q43038643",
+      "wikipedia": "",
+      "website": "http://www.theatredelaville-paris.com/",
+      "source": "http://www.wikidata.org/entity/Q43038643"
+    },
+    {
       "id": "Q3527633",
       "name": "théâtre de Laval",
       "city": "Laval",
@@ -97784,17 +97806,6 @@
       "source": "http://www.wikidata.org/entity/Q104290741"
     },
     {
-      "id": "Q140697456",
-      "name": "Théâtre de Passy",
-      "city": "16e arrondissement de Paris",
-      "lat": 48.862725,
-      "lon": 2.287592,
-      "wikidata": "http://www.wikidata.org/entity/Q140697456",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_Passy",
-      "website": "https://theatredepassy.fr",
-      "source": "http://www.wikidata.org/entity/Q140697456"
-    },
-    {
       "id": "Q115255744",
       "name": "théâtre de Passy",
       "city": "16e arrondissement de Paris",
@@ -97804,6 +97815,17 @@
       "wikipedia": "",
       "website": "https://theatredepassy.fr/",
       "source": "http://www.wikidata.org/entity/Q115255744"
+    },
+    {
+      "id": "Q140697456",
+      "name": "Théâtre de Passy",
+      "city": "16e arrondissement de Paris",
+      "lat": 48.862725,
+      "lon": 2.287592,
+      "wikidata": "http://www.wikidata.org/entity/Q140697456",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_Passy",
+      "website": "https://theatredepassy.fr",
+      "source": "http://www.wikidata.org/entity/Q140697456"
     },
     {
       "id": "Q3527644",
@@ -98314,7 +98336,7 @@
     {
       "id": "Q1934495",
       "name": "théâtre des Bouffes-Parisiens",
-      "city": "2e arrondissement de Paris",
+      "city": "Paris",
       "lat": 48.868361111,
       "lon": 2.335444444,
       "wikidata": "http://www.wikidata.org/entity/Q1934495",
@@ -98620,17 +98642,6 @@
       "source": "http://www.wikidata.org/entity/Q3527760"
     },
     {
-      "id": "Q2430641",
-      "name": "théâtre des Nouveautés",
-      "city": "9e arrondissement de Paris",
-      "lat": 48.87138889,
-      "lon": 2.345,
-      "wikidata": "http://www.wikidata.org/entity/Q2430641",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_des_Nouveaut%C3%A9s",
-      "website": "http://theatredesnouveautes.efilprod.net",
-      "source": "http://www.wikidata.org/entity/Q2430641"
-    },
-    {
       "id": "Q16680084",
       "name": "théâtre des Nouveautés",
       "city": "Toulouse",
@@ -98640,6 +98651,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_des_Nouveaut%C3%A9s_(Toulouse)",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q16680084"
+    },
+    {
+      "id": "Q2430641",
+      "name": "théâtre des Nouveautés",
+      "city": "9e arrondissement de Paris",
+      "lat": 48.87138889,
+      "lon": 2.345,
+      "wikidata": "http://www.wikidata.org/entity/Q2430641",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_des_Nouveaut%C3%A9s",
+      "website": "http://theatredesnouveautes.efilprod.net",
+      "source": "http://www.wikidata.org/entity/Q2430641"
     },
     {
       "id": "Q46487534",
@@ -99137,17 +99159,6 @@
       "source": "http://www.wikidata.org/entity/Q3527805"
     },
     {
-      "id": "Q7799925",
-      "name": "théâtre du Palais-Royal",
-      "city": "Paris",
-      "lat": 48.862996,
-      "lon": 2.337373,
-      "wikidata": "http://www.wikidata.org/entity/Q7799925",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_du_Palais-Royal_(1641%E2%80%931781)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q7799925"
-    },
-    {
       "id": "Q3527809",
       "name": "théâtre du Palais-Royal",
       "city": "1er arrondissement de Paris",
@@ -99157,6 +99168,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_du_Palais-Royal",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q3527809"
+    },
+    {
+      "id": "Q7799925",
+      "name": "théâtre du Palais-Royal",
+      "city": "Paris",
+      "lat": 48.862996,
+      "lon": 2.337373,
+      "wikidata": "http://www.wikidata.org/entity/Q7799925",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_du_Palais-Royal_(1641%E2%80%931781)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q7799925"
     },
     {
       "id": "Q19407239",
@@ -99687,15 +99709,15 @@
       "source": "http://www.wikidata.org/entity/Q97727799"
     },
     {
-      "id": "Q63197222",
+      "id": "Q3527475",
       "name": "théâtre Gérard-Philipe",
-      "city": "Somain",
-      "lat": 50.357867,
-      "lon": 3.281874,
-      "wikidata": "http://www.wikidata.org/entity/Q63197222",
-      "wikipedia": "",
-      "website": "http://ville-somain.fr/culture-sports-et-loisirs/theatre-municipal-gerard-philipe/?lang=fr",
-      "source": "http://www.wikidata.org/entity/Q63197222"
+      "city": "Saint-Denis",
+      "lat": 48.9383,
+      "lon": 2.35019,
+      "wikidata": "http://www.wikidata.org/entity/Q3527475",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_G%C3%A9rard-Philipe_(Saint-Denis)",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3527475"
     },
     {
       "id": "Q3527474",
@@ -99709,15 +99731,15 @@
       "source": "http://www.wikidata.org/entity/Q3527474"
     },
     {
-      "id": "Q3527475",
+      "id": "Q63197222",
       "name": "théâtre Gérard-Philipe",
-      "city": "Saint-Denis",
-      "lat": 48.9383,
-      "lon": 2.35019,
-      "wikidata": "http://www.wikidata.org/entity/Q3527475",
-      "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_G%C3%A9rard-Philipe_(Saint-Denis)",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q3527475"
+      "city": "Somain",
+      "lat": 50.357867,
+      "lon": 3.281874,
+      "wikidata": "http://www.wikidata.org/entity/Q63197222",
+      "wikipedia": "",
+      "website": "http://ville-somain.fr/culture-sports-et-loisirs/theatre-municipal-gerard-philipe/?lang=fr",
+      "source": "http://www.wikidata.org/entity/Q63197222"
     },
     {
       "id": "Q63871040",
@@ -99841,17 +99863,6 @@
       "source": "http://www.wikidata.org/entity/Q43037358"
     },
     {
-      "id": "Q64447868",
-      "name": "Théâtre Jean-Vilar",
-      "city": "Bourgoin-Jallieu",
-      "lat": 45.585212,
-      "lon": 5.276935,
-      "wikidata": "http://www.wikidata.org/entity/Q64447868",
-      "wikipedia": "",
-      "website": "",
-      "source": "http://www.wikidata.org/entity/Q64447868"
-    },
-    {
       "id": "Q3527486",
       "name": "théâtre Jean-Vilar",
       "city": "Montpellier",
@@ -99861,6 +99872,17 @@
       "wikipedia": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Jean-Vilar_(Montpellier)",
       "website": "http://www.theatrejeanvilar.montpellier.fr",
       "source": "http://www.wikidata.org/entity/Q3527486"
+    },
+    {
+      "id": "Q64447868",
+      "name": "Théâtre Jean-Vilar",
+      "city": "Bourgoin-Jallieu",
+      "lat": 45.585212,
+      "lon": 5.276935,
+      "wikidata": "http://www.wikidata.org/entity/Q64447868",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q64447868"
     },
     {
       "id": "Q16666849",
@@ -99920,7 +99942,7 @@
     {
       "id": "Q3527852",
       "name": "théâtre la Renaissance",
-      "city": "Oullins",
+      "city": "Oullins-Pierre-Bénite",
       "lat": 45.7165,
       "lon": 4.81077,
       "wikidata": "http://www.wikidata.org/entity/Q3527852",
@@ -99975,7 +99997,7 @@
     {
       "id": "Q3527499",
       "name": "théâtre Le Méry",
-      "city": "17e arrondissement de Paris",
+      "city": "place de Clichy",
       "lat": 48.88377,
       "lon": 2.32684,
       "wikidata": "http://www.wikidata.org/entity/Q3527499",
@@ -102622,6 +102644,28 @@
       "wikipedia": "",
       "website": "",
       "source": "http://www.wikidata.org/entity/Q63967153"
+    },
+    {
+      "id": "Q142866213",
+      "name": "voie B/2",
+      "city": "Gaillon",
+      "lat": 48.869463,
+      "lon": 2.335858,
+      "wikidata": "http://www.wikidata.org/entity/Q142866213",
+      "wikipedia": "",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q142866213"
+    },
+    {
+      "id": "Q3389692",
+      "name": "voie DH/15",
+      "city": "15e arrondissement de Paris",
+      "lat": 48.847,
+      "lon": 2.29275,
+      "wikidata": "http://www.wikidata.org/entity/Q3389692",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Place_Alfred-Dreyfus",
+      "website": "",
+      "source": "http://www.wikidata.org/entity/Q3389692"
     },
     {
       "id": "Q42296572",
